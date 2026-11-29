@@ -6,9 +6,9 @@ export default function About({ v }: { v: HomeState }) {
   return (
     <section id="about" style={{ position: "relative", padding: "110px 0", overflow: "hidden" }}>
       <div aria-hidden="true" style={{ position: "absolute", right: "-200px", top: "40px", width: "520px", height: "520px", borderRadius: "50%", background: "radial-gradient(circle, rgba(11,111,216,.10), rgba(11,111,216,0) 70%)" }} />
-      <div className="wrap" style={{ position: "relative", display: "flex", flexWrap: "wrap", gap: "72px", alignItems: "center" }}>
+      <div className="wrap about-wrap" style={{ position: "relative", display: "flex", flexWrap: "wrap", gap: "72px", alignItems: "center" }}>
         {/* visual collage */}
-        <div style={{ flex: "1 1 500px", minWidth: "0", position: "relative", height: "600px" }}>
+        <div className="about-collage" style={{ flex: "1 1 min(500px, 100%)", minWidth: "0", position: "relative", height: "600px" }}>
           <div className="zoom" style={{ position: "absolute", left: "0", top: "0", width: "78%", height: "82%", borderRadius: "36px", overflow: "hidden", boxShadow: "0 34px 70px rgba(11,60,130,.16)" }}>
             <img src="/images/about-main.webp" alt="Saku Gums technician checking a thickener sample in the manufacturing plant" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "38% center" }} />
           </div>
@@ -37,7 +37,7 @@ export default function About({ v }: { v: HomeState }) {
             </div>
           </div>
           {/* innovation card */}
-          <div className="floaty" style={{ position: "absolute", left: "-8px", bottom: "34px", width: "300px", padding: "20px 22px", borderRadius: "24px", background: "rgba(255,255,255,.92)", backdropFilter: "blur(14px)", border: "1px solid #ffffff", boxShadow: "0 24px 50px rgba(11,60,130,.16)", display: "flex", gap: "14px", alignItems: "center" }}>
+          <div className="floaty about-chip" style={{ position: "absolute", left: "-8px", bottom: "34px", width: "300px", padding: "20px 22px", borderRadius: "24px", background: "rgba(255,255,255,.92)", backdropFilter: "blur(14px)", border: "1px solid #ffffff", boxShadow: "0 24px 50px rgba(11,60,130,.16)", display: "flex", gap: "14px", alignItems: "center" }}>
             <div style={{ flex: "none", width: "54px", height: "54px", borderRadius: "16px", background: "#0B6FD8", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
                 <path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3M7 15h10" />
@@ -57,7 +57,7 @@ export default function About({ v }: { v: HomeState }) {
           </div>
         </div>
         {/* content */}
-        <div style={{ flex: "1 1 500px", minWidth: "0", display: "flex", flexDirection: "column", gap: "22px" }}>
+        <div style={{ flex: "1 1 min(500px, 100%)", minWidth: "0", display: "flex", flexDirection: "column", gap: "22px" }}>
           <span className="eyebrow" style={{ alignSelf: "flex-start" }}>
             ABOUT SAKU GUMS INDUSTRIES
           </span>
@@ -73,46 +73,46 @@ export default function About({ v }: { v: HomeState }) {
             &amp;
             D-driven production delivers products that perform consistently, batch after batch, while saving water, power and heat.
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "12px" }}>
-            <div style={{ display: "flex", gap: "12px", alignItems: "center", padding: "14px 16px", borderRadius: "18px", background: "#F5F9FF", border: "1px solid #E3EBF5" }}>
-              <span style={{ flex: "none", width: "36px", height: "36px", borderRadius: "12px", background: "#0B6FD8", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+          <div className="about-checks">
+            <div className="about-check">
+              <span className="about-check-ico">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.6" aria-hidden="true">
                   <path d="m5 12 5 5L20 7" />
                 </svg>
               </span>
-              <span style={{ fontWeight: "700", fontSize: "14.5px" }}>
+              <span className="about-check-t">
                 Natural gum thickeners
               </span>
             </div>
-            <div style={{ display: "flex", gap: "12px", alignItems: "center", padding: "14px 16px", borderRadius: "18px", background: "#F5F9FF", border: "1px solid #E3EBF5" }}>
-              <span style={{ flex: "none", width: "36px", height: "36px", borderRadius: "12px", background: "#0B6FD8", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+            <div className="about-check">
+              <span className="about-check-ico">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.6" aria-hidden="true">
                   <path d="m5 12 5 5L20 7" />
                 </svg>
               </span>
-              <span style={{ fontWeight: "700", fontSize: "14.5px" }}>
+              <span className="about-check-t">
                 Synthetic polymers
               </span>
             </div>
-            <div style={{ display: "flex", gap: "12px", alignItems: "center", padding: "14px 16px", borderRadius: "18px", background: "#F5F9FF", border: "1px solid #E3EBF5" }}>
-              <span style={{ flex: "none", width: "36px", height: "36px", borderRadius: "12px", background: "#0B6FD8", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+            <div className="about-check">
+              <span className="about-check-ico">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.6" aria-hidden="true">
                   <path d="m5 12 5 5L20 7" />
                 </svg>
               </span>
-              <span style={{ fontWeight: "700", fontSize: "14.5px" }}>
+              <span className="about-check-t">
                 Binders{" "}
                 &amp;
                 {" "}softeners
               </span>
             </div>
-            <div style={{ display: "flex", gap: "12px", alignItems: "center", padding: "14px 16px", borderRadius: "18px", background: "#F5F9FF", border: "1px solid #E3EBF5" }}>
-              <span style={{ flex: "none", width: "36px", height: "36px", borderRadius: "12px", background: "#0B6FD8", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+            <div className="about-check">
+              <span className="about-check-ico">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.6" aria-hidden="true">
                   <path d="m5 12 5 5L20 7" />
                 </svg>
               </span>
-              <span style={{ fontWeight: "700", fontSize: "14.5px" }}>
+              <span className="about-check-t">
                 Pretreatment agents
               </span>
             </div>

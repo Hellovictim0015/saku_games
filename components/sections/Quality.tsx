@@ -77,7 +77,7 @@ export default function Quality({ v }: { v: HomeState }) {
           </div>
         </div>
         {/* lab instruments */}
-        <div style={{ marginTop: "56px", borderRadius: "28px", background: "#ffffff", border: "1px solid #E3EBF5", boxShadow: "0 24px 50px rgba(11,60,130,.07)", padding: "28px 32px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
+        <div className="lab-box" style={{ marginTop: "56px", borderRadius: "28px", background: "#ffffff", border: "1px solid #E3EBF5", boxShadow: "0 24px 50px rgba(11,60,130,.07)", padding: "28px 32px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ flex: "0 0 auto" }}>
             <div style={{ fontWeight: "800", fontSize: "19px" }}>
               Inside our lab
@@ -88,7 +88,7 @@ export default function Quality({ v }: { v: HomeState }) {
               {" "}compliance
             </div>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", flex: "1 1 600px", justifyContent: "flex-end" }}>
+          <div className="lab-chips" style={{ display: "flex", flexWrap: "wrap", gap: "10px", flex: "1 1 min(600px, 100%)", justifyContent: "flex-end" }}>
             <span className="lab-chip">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B6FD8" strokeWidth="2" aria-hidden="true">
                 <path d="M3 12h3l3-8 4 16 3-8h5" />
@@ -114,6 +114,7 @@ export default function Quality({ v }: { v: HomeState }) {
               </svg>
               IR Moisture Meter
             </span>
+            <span className="lab-break" aria-hidden="true" />
             <span className="lab-chip" style={{ background: "#E3F7EE", color: "#11744A", borderColor: "#CDEFDD" }}>
               Formaldehyde-free
             </span>

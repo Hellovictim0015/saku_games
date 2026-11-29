@@ -9,7 +9,10 @@ export default function Hero({ v }: { v: HomeState }) {
       {v.slides.map((s: any, i: number) => (
         <Fragment key={i}>
           <div style={{ position: "absolute", inset: "0", opacity: s.op, transition: "opacity 1.4s ease" }}>
-            <img className="kb" src={s.img} alt="" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} />
+            <picture>
+              <source media="(max-width: 767px)" srcSet={s.mob} />
+              <img className="kb" src={s.img} alt="" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} />
+            </picture>
           </div>
         </Fragment>
       ))}

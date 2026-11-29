@@ -173,3 +173,52 @@ html{scroll-behavior:smooth}
 .why-card:hover h3{color:#fff}.why-card:hover p{color:rgba(255,255,255,.88)}.why-card:hover .why-card-no{color:rgba(255,255,255,.7)}
 @media (max-width:1100px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.why-photo{grid-column:1 / -1;grid-row:auto;min-height:420px}}
 @media (max-width:640px){.why-grid{grid-template-columns:minmax(0,1fr)}.why-photo-title{font-size:22px}.why-stat-n{font-size:22px}.why-card{padding:22px 20px}}
+
+/* ===== Trust & certifications: responsive ===== */
+.trust-main{padding:40px;background:linear-gradient(135deg,#EAF3FF 0%,#F6F1FF 100%);border-color:#DCE8FB;display:flex;flex-direction:column;gap:18px}
+.trust-h{font-size:38px !important}
+.trust-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.trust-stat{background:#fff;border-radius:18px;padding:18px;min-width:0}
+.trust-stat-n{font-weight:800;font-size:30px;line-height:1.1}
+.trust-stat-l{font-size:13px;color:#51607A;font-weight:600;margin-top:2px}
+.trust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.trust-item{padding:24px;min-width:0;overflow-wrap:anywhere}
+@media (max-width:900px){.trust-main{padding:30px 26px}.trust-h{font-size:32px !important}}
+@media (max-width:560px){.trust-main{padding:24px 18px;gap:14px}.trust-h{font-size:26px !important;letter-spacing:-.8px !important}.trust-stats{gap:8px}.trust-stat{padding:12px 10px}.trust-stat-n{font-size:21px}.trust-stat-l{font-size:11.5px}.trust-item{padding:18px 16px}}
+@media (max-width:380px){.trust-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== About: responsive ===== */
+.about-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about-check{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:18px;background:#F5F9FF;border:1px solid #E3EBF5;min-width:0;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s,background .35s}
+.about-check:hover{transform:translateY(-3px);background:#fff;border-color:#BFD6F2;box-shadow:0 14px 28px rgba(11,111,216,.12)}
+.about-check-ico{flex:none;width:36px;height:36px;border-radius:12px;background:#0B6FD8;display:inline-flex;align-items:center;justify-content:center}
+.about-check-t{font-weight:700;font-size:14.5px;line-height:1.3;min-width:0;overflow-wrap:break-word}
+@media (max-width:900px){.about-wrap{gap:44px !important}#about{padding:80px 0 !important}.about-collage{height:520px !important}}
+@media (max-width:560px){
+  #about{padding:64px 0 !important}
+  .about-wrap{gap:36px !important}
+  .about-collage{height:420px !important}
+  .about-chip{width:min(260px,72%) !important;padding:14px 16px !important;left:0 !important;bottom:16px !important;border-radius:20px !important;gap:12px !important}
+  .about-check{padding:12px;gap:10px;border-radius:16px}
+  .about-check-ico{width:30px;height:30px;border-radius:10px}
+  .about-check-t{font-size:13.5px}
+}
+@media (max-width:400px){.about-checks{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== Quality: "Inside our lab" box on small screens ===== */
+.lab-chip{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s,border-color .3s}
+.lab-chip:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(11,111,216,.14);border-color:#BFD6F2}
+.lab-break{display:none}
+@media (max-width:900px){.lab-chips{justify-content:flex-start !important}}
+@media (max-width:640px){
+  .lab-box{margin-top:40px !important;padding:22px 18px !important;gap:16px !important;border-radius:24px !important}
+  .lab-chips{gap:8px !important;justify-content:flex-start !important;padding-top:16px;border-top:1px dashed #D7E3F3;width:100%}
+  .lab-chip{padding:9px 13px;font-size:13px;gap:7px}
+  .lab-break{display:block;flex-basis:100%;height:0}
+}
+
+/* ===== Hero on phones: portrait photos, vertical wash so text stays readable ===== */
+@media (max-width:767px){
+  .hero-wash{background:linear-gradient(180deg,color-mix(in srgb,var(--t2) 97%,transparent) 0%,color-mix(in srgb,var(--t2) 88%,transparent) 42%,color-mix(in srgb,var(--t2) 22%,transparent) 72%,color-mix(in srgb,var(--t2) 0%,transparent) 100%)}
+  .hero-tint{opacity:.1}
+}

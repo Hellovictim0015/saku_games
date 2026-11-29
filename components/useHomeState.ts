@@ -64,6 +64,9 @@ export function useHomeState(): HomeState {
       h1: '/images/hero-print.webp',
       h2: '/images/hero-fabric.webp',
       h3: '/images/hero-binder.webp',
+      m1: '/images/hero-print-mobile.webp',
+      m2: '/images/hero-fabric-mobile.webp',
+      m3: '/images/hero-binder-mobile.webp',
       wide: '/images/dye-wide.jpg',
       pink: '/images/dye-pink.jpg',
       blue: '/images/dye-blue.jpg',
@@ -75,14 +78,15 @@ export function useHomeState(): HomeState {
       green: '/images/dye-green.jpg'
     };
     const slideData = [
-      { img: img.h1, eyebrow: 'MANUFACTURER & EXPORTER · SINCE 2013', titleA: 'Leading Textile Printing', titleB: 'Chemicals Manufacturer in India', text: 'Eco-friendly auxiliaries, thickeners and binders that bring vibrant prints and superior fabric quality.' },
-      { img: img.h2, eyebrow: 'PRINTING THICKENERS & BINDERS', titleA: 'Innovative Chemical Solutions for', titleB: 'Precise Fabric Printing', text: 'From advanced printing thickeners to specialty softeners – engineered in Ahmedabad for global quality.' },
-      { img: img.h3, eyebrow: 'R&D-DRIVEN · ECO-FRIENDLY', titleA: 'Complete Range of Textile', titleB: 'Printing & Processing Chemicals', text: 'Enhance colour vibrancy and fabric feel with our sustainable thickeners, inks and finishing agents.' }
+      { img: img.h1, mob: img.m1, eyebrow: 'MANUFACTURER & EXPORTER · SINCE 2013', titleA: 'Leading Textile Printing', titleB: 'Chemicals Manufacturer in India', text: 'Eco-friendly auxiliaries, thickeners and binders that bring vibrant prints and superior fabric quality.' },
+      { img: img.h2, mob: img.m2, eyebrow: 'PRINTING THICKENERS & BINDERS', titleA: 'Innovative Chemical Solutions for', titleB: 'Precise Fabric Printing', text: 'From advanced printing thickeners to specialty softeners – engineered in Ahmedabad for global quality.' },
+      { img: img.h3, mob: img.m3, eyebrow: 'R&D-DRIVEN · ECO-FRIENDLY', titleA: 'Complete Range of Textile', titleB: 'Printing & Processing Chemicals', text: 'Enhance colour vibrancy and fabric feel with our sustainable thickeners, inks and finishing agents.' }
     ];
     const cur = st.slide;
     const slides = slideData.map((s: any, i: number) => {
       return {
         img: s.img,
+        mob: s.mob,
         op: i === cur ? 1 : 0,
         label: 'Show slide ' + (i + 1),
         dotW: i === cur ? '48px' : '22px',

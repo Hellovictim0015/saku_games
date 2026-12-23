@@ -1,0 +1,54 @@
+body:has(.ad-wrap), body:has(.ad-center) { background: #f3f6fb; }
+.ad-center { min-height: 100vh; display: grid; place-items: center; padding: 20px; font-family: var(--font-jakarta), system-ui, sans-serif; }
+.ad-wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; font-family: var(--font-jakarta), system-ui, sans-serif; color: #12233f; }
+.ad-card { background: #fff; border: 1px solid #e1e8f3; border-radius: 14px; padding: 16px; box-shadow: 0 6px 20px rgba(20, 50, 110, .06); }
+.ad-login { width: min(380px, 100%); display: grid; gap: 12px; padding: 28px; }
+.ad-login h1 { margin: 0; font-size: 24px; }
+.ad-login p { margin: 0 0 6px; color: #5b6b86; }
+.ad-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+.ad-top h1 { margin: 0; font-size: 26px; }
+.ad-top span { color: #5b6b86; font-size: 14px; }
+.ad-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.ad-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.ad-cat { display: flex; flex-direction: column; gap: 12px; }
+.ad-thumb { aspect-ratio: 4 / 3; border-radius: 10px; background: #eaf0fa; overflow: hidden; display: grid; place-items: center; color: #8a98b2; font-size: 13px; }
+.ad-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ad-meta { display: grid; gap: 4px; flex: 1; }
+.ad-meta small { color: #5b6b86; }
+.ad-meta p { margin: 4px 0 0; font-size: 13px; color: #44546f; }
+input, textarea { font: inherit; padding: 10px 12px; border: 1px solid #cfd9ea; border-radius: 9px; background: #fff; width: 100%; box-sizing: border-box; }
+input:focus, textarea:focus { outline: 2px solid #1f5fd6; outline-offset: 0; border-color: transparent; }
+.ad-search { width: 200px; }
+.ad-btn { font: inherit; font-weight: 700; background: #1f5fd6; color: #fff; border: 0; border-radius: 9px; padding: 10px 16px; cursor: pointer; transition: background .2s, transform .15s; }
+.ad-btn:hover { background: #174bb0; transform: translateY(-1px); }
+.ad-btn:disabled { opacity: .6; cursor: default; transform: none; }
+.ad-sm { padding: 7px 12px; font-size: 13px; }
+.ad-ghost { background: #e8eefa; color: #1f4aa5; }
+.ad-ghost:hover { background: #d9e4f8; }
+.ad-danger { background: #fdecec; color: #b42323; }
+.ad-danger:hover { background: #f9d6d6; }
+.ad-err { background: #fdecec; color: #b42323; padding: 9px 12px; border-radius: 9px; font-size: 14px; }
+.ad-modal { position: fixed; inset: 0; background: rgba(10, 25, 55, .55); display: grid; place-items: center; padding: 16px; overflow-y: auto; z-index: 50; }
+.ad-form { width: min(480px, 100%); display: grid; gap: 12px; max-height: 94vh; overflow-y: auto; }
+.ad-form h2 { margin: 0; }
+.ad-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3a4a66; }
+.ad-prev { display: flex; align-items: center; gap: 12px; }
+.ad-prev img { width: 140px; height: 105px; object-fit: cover; border-radius: 10px; border: 1px solid #e1e8f3; }
+select.ad-select { font: inherit; padding: 10px 12px; border: 1px solid #cfd9ea; border-radius: 9px; background: #fff; width: 100%; box-sizing: border-box; }
+.ad-row select.ad-select { width: auto; max-width: 240px; }
+.ad-top a, .ad-form a { color: #1f5fd6; font-weight: 600; }
+.ad-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ad-table th { text-align: left; padding: 12px; background: #f5f8fd; color: #5b6b86; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.ad-table td { padding: 10px 12px; border-top: 1px solid #edf1f8; vertical-align: middle; }
+.ad-mini { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; background: #eaf0fa; display: block; }
+.ad-wide { width: min(820px, 100%); }
+.ad-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ad-fs { border: 1px solid #e1e8f3; border-radius: 10px; padding: 12px; display: grid; gap: 10px; margin: 0; }
+.ad-fs legend { font-size: 13px; font-weight: 700; color: #3a4a66; padding: 0 6px; }
+.ad-spec { display: grid; grid-template-columns: 1fr 1.5fr auto; gap: 8px; }
+.ad-slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.ad-slot { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.ad-slot input[type=file] { font-size: 12px; padding: 6px; }
+.ad-slotimg { aspect-ratio: 1; border-radius: 10px; background: #eaf0fa; display: grid; place-items: center; overflow: hidden; color: #8a98b2; font-size: 13px; }
+.ad-slotimg img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .ad-2 { grid-template-columns: 1fr; } .ad-slots { grid-template-columns: repeat(2, 1fr); } .ad-spec { grid-template-columns: 1fr; } }

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "8a19945ce7ed",
+    "name": "Textile Printing Chemicals & Auxiliaries",
+    "slug": "textile-printing-chemicals-and-auxiliaries",
+    "description": "",
+    "count": 22,
+    "image": "",
+    "order": 1,
+    "createdAt": "2026-12-19T18:02:54.993Z"
+  },
+  {
+    "id": "ff1d142669d9",
+    "name": "Textile Chemicals",
+    "slug": "textile-chemicals",
+    "description": "",
+    "count": 14,
+    "image": "",
+    "order": 2,
+    "createdAt": "2026-12-19T18:02:54.997Z"
+  },
+  {
+    "id": "a657ae5aa8dd",
+    "name": "Textile Auxiliaries",
+    "slug": "textile-auxiliaries",
+    "description": "",
+    "count": 15,
+    "image": "",
+    "order": 3,
+    "createdAt": "2026-12-19T18:02:54.997Z"
+  },
+  {
+    "id": "72df5faa3cc2",
+    "name": "Textile Softeners",
+    "slug": "textile-softeners",
+    "description": "",
+    "count": 10,
+    "image": "",
+    "order": 4,
+    "createdAt": "2026-12-19T18:02:54.997Z"
+  },
+  {
+    "id": "817d7607c25f",
+    "name": "Dyeing Auxiliaries",
+    "slug": "dyeing-auxiliaries",
+    "description": "",
+    "count": 9,
+    "image": "",
+    "order": 5,
+    "createdAt": "2026-12-19T18:02:54.998Z"
+  },
+  {
+    "id": "57a8e9151de1",
+    "name": "Finishing Chemicals",
+    "slug": "finishing-chemicals",
+    "description": "",
+    "count": 6,
+    "image": "",
+    "order": 6,
+    "createdAt": "2026-12-19T18:02:54.998Z"
+  },
+  {
+    "id": "103c4963305b",
+    "name": "Chemical Binders",
+    "slug": "chemical-binders",
+    "description": "",
+    "count": 5,
+    "image": "",
+    "order": 7,
+    "createdAt": "2026-12-19T18:02:54.998Z"
+  },
+  {
+    "id": "f3a7aedece1f",
+    "name": "Pretreatment Auxiliaries",
+    "slug": "pretreatment-auxiliaries",
+    "description": "",
+    "count": 5,
+    "image": "",
+    "order": 8,
+    "createdAt": "2026-12-19T18:02:54.998Z"
+  },
+  {
+    "id": "9cab520a009f",
+    "name": "Screen Printing Inks",
+    "slug": "screen-printing-inks",
+    "description": "",
+    "count": 4,
+    "image": "",
+    "order": 9,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "5b597f8742f3",
+    "name": "Printing Thickener",
+    "slug": "printing-thickener",
+    "description": "",
+    "count": 3,
+    "image": "",
+    "order": 10,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "c9a5c691b2da",
+    "name": "Textile Finishing Chemicals",
+    "slug": "textile-finishing-chemicals",
+    "description": "",
+    "count": 3,
+    "image": "",
+    "order": 11,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "a8c707382d10",
+    "name": "Sizing Chemicals",
+    "slug": "sizing-chemicals",
+    "description": "",
+    "count": 3,
+    "image": "",
+    "order": 12,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "6d34813050f0",
+    "name": "Guar Gum Derivatives",
+    "slug": "guar-gum-derivatives",
+    "description": "",
+    "count": 2,
+    "image": "",
+    "order": 13,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "c75ac786cfb7",
+    "name": "Textile Enzymes",
+    "slug": "textile-enzymes",
+    "description": "",
+    "count": 2,
+    "image": "",
+    "order": 14,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "296aa7be9e44",
+    "name": "Discharge Chemical",
+    "slug": "discharge-chemical",
+    "description": "",
+    "count": 2,
+    "image": "",
+    "order": 15,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  },
+  {
+    "id": "65c71f11aeaa",
+    "name": "Reactive Dyes",
+    "slug": "reactive-dyes",
+    "description": "",
+    "count": 1,
+    "image": "",
+    "order": 16,
+    "createdAt": "2026-12-19T18:02:54.999Z"
+  }
+]

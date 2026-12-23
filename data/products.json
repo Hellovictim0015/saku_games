@@ -1,0 +1,5400 @@
+[
+  {
+    "id": "e8e0bbedcea7",
+    "title": "Foil Binder",
+    "slug": "foil-binder",
+    "categoryId": "103c4963305b",
+    "price": "85",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "60 - 220 kgs",
+    "description": "Foil binder is a textile adhesive used to create patterns and motifs. It's designed to bind gold bronze particles to create a glossy, lustrous surface finish. Foil binder is used for printing gold and silver on textiles. Textile binders form a matrix to trap pigment particles.",
+    "specs": [
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "Golden"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "TEXTILE GRADE"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnlj-513abda643.png",
+      "mxuqnnqi-6670c241ed.jpg",
+      "mxuqnnse-cd1690f93e.jpg",
+      "mxuqnnwi-1a122c3582.jpg"
+    ],
+    "order": 1,
+    "createdAt": "2026-12-19T18:16:30.892Z"
+  },
+  {
+    "id": "85438b169713",
+    "title": "Textile Pigment Printing Binder",
+    "slug": "textile-pigment-printing-binder",
+    "categoryId": "103c4963305b",
+    "price": "63",
+    "unit": "Kg",
+    "usage": "PRINTING",
+    "packagingSize": "50 - 220 KGS",
+    "description": "Emulsifier For Pigment, Liquid Cationic Surfactant etc. The range of products offered by us is of premium quality that boasts of client's confidence. We consider passing each and every finished product through stringent product inspection processes, in order to ensure that deliveries made at our client's end, are absolutely flawless.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "Color",
+        "value": "WHITE"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "TEXTILE GRADE"
+      },
+      {
+        "label": "Type",
+        "value": "Textile Pigment Binder"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnm7-778562332c.png",
+      "mxuqnnq4-201216003a.jpg",
+      "mxuqnnty-fb81c78f58.jpg",
+      ""
+    ],
+    "order": 2,
+    "createdAt": "2026-12-19T18:16:30.894Z"
+  },
+  {
+    "id": "a44de66a537d",
+    "title": "Khadi Binder",
+    "slug": "khadi-binder",
+    "categoryId": "103c4963305b",
+    "price": "115",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Khadi Binder products by Saku Gums Industries are high-quality, natural binders used in various applications like textiles and adhesives. They offer excellent binding strength, flexibility, and durability. The products are derived from natural sources, ensuring eco-friendliness and sustainability. They are designed to enhance the performance and longevity of materials, making them suitable for industrial and artisanal use. For precise technical details, consulting the product datasheet is recommended.",
+    "specs": [
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646650488/7746748/khadi-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnmg-a407cb447e.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 3,
+    "createdAt": "2026-12-19T18:16:30.894Z"
+  },
+  {
+    "id": "5b29b94ea6b7",
+    "title": "Zari Binder",
+    "slug": "zari-binder",
+    "categoryId": "103c4963305b",
+    "price": "90",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Zari Binder by Saku Gums Industries is a high-performance adhesive designed for industrial applications. It offers excellent bonding strength, flexibility, and resistance to environmental factors. Its key features include fast curing, low viscosity for easy application, and strong adhesion to various substrates. Ideal for use in packaging, automotive, and construction industries, it ensures durability and reliability in demanding conditions.",
+    "specs": [
+      {
+        "label": "Binder Type",
+        "value": "Silicone"
+      },
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Brand",
+        "value": "Sau Gums Industries"
+      },
+      {
+        "label": "Ph Value",
+        "value": "6-8"
+      },
+      {
+        "label": "Purity",
+        "value": "99 %"
+      },
+      {
+        "label": "Solid Content",
+        "value": "35 %"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646753062/7746748/zari-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnld-17e9b753bd.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 4,
+    "createdAt": "2026-12-19T18:16:30.894Z"
+  },
+  {
+    "id": "358b9b56009e",
+    "title": "Textile Chemical Binder",
+    "slug": "textile-chemical-binder",
+    "categoryId": "103c4963305b",
+    "price": "65",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries' textile chemical binders offer exceptional adhesion and flexibility for fabric applications. These binders enhance color vibrancy, wash fastness, and durability. Specifications include low viscosity for easy application, quick drying times, and compatibility with various textile fibers. They are designed to meet industry standards for eco-friendliness and performance, providing reliable results in textile manufacturing and finishing processes.",
+    "specs": [
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646508397/7746748/textile-chemical-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnhm-8f66f73505.jpg",
+      "mxuqnnva-e3d9300ea6.png",
+      "",
+      ""
+    ],
+    "order": 5,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "bf9fc88cbaa0",
+    "title": "KRS (Discharge Agent)",
+    "slug": "krs-discharge-agent",
+    "categoryId": "296aa7be9e44",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Textile",
+    "packagingSize": "60 KGS",
+    "description": "Anionic Dispersant is a synergistic extract of oil that has been dissolved in primary aliphatic alcohol and hydrocarbon solvent. When added to the alkyd paints, the additive has the capability to improve the gloss and vehicle separation control in the total system.",
+    "specs": [
+      {
+        "label": "Printing Method",
+        "value": "Screen Printing"
+      },
+      {
+        "label": "Discharge Type",
+        "value": "Color Discharge"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Silk, Cotton, Blends, Viscose, Modal"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Flash Point",
+        "value": "35 Degree C"
+      },
+      {
+        "label": "Appearance",
+        "value": "Amber colored free flowing viscous liquid"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnjm-0fe6134a83.png",
+      "mxuqnnoi-67c2e8c8e3.jpg",
+      "",
+      ""
+    ],
+    "order": 6,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "f95dcab1a5be",
+    "title": "Padding Agent",
+    "slug": "padding-agent",
+    "categoryId": "296aa7be9e44",
+    "price": "",
+    "unit": "Kg",
+    "usage": "Textile",
+    "packagingSize": "50 & 200 Kgs",
+    "description": "Is a low foaming padding auxiliary for continuous and semi-continuous dyeing process.",
+    "specs": [
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Dyeing"
+      },
+      {
+        "label": "Fiber Compatibility",
+        "value": "Polyester, Cotton, Blends, Denim"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Type",
+        "value": "Anionic"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnny8-1aeaa213fc.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 7,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "e6770d3669e4",
+    "title": "Dyeing Auxiliaries Chemicals",
+    "slug": "dyeing-auxiliaries-chemicals",
+    "categoryId": "817d7607c25f",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Dyeing Process",
+    "packagingSize": "",
+    "description": "Saku Gum Chemicals: Dyeing Auxiliaries Saku Gum Chemicals offers a range of dyeing auxiliaries designed to enhance the efficiency and quality of dyeing processes. These auxiliaries include dispersing agents, leveling agents, and wetting agents, among others, specifically formulated to optimize dye uptake, uniformity, and color fastness. 1. Dispersing Agents: These are used to improve the dispersion of dyes in water, preventing agglomeration and ensuring even color distribution across fibers. Ideal for synthetic and cellulose fibers, they enhance dye solubility and reduce streaking. 2. Leveling Agents: Essential for uniform dyeing, leveling agents help dyes penetrate fibers evenly, especially in critical shades. They control dye migration and enable consistent coloration, minimizing the risk of shade variations. 3. Wetting Agents: Wetting agents improve the wetting properties of fibers, allowing dyes to penetrate more efficiently. This ensures deeper and more vibrant shades, particularly in hydrophobic fibers. Saku Gum Chemicals' auxiliaries are engineered to meet diverse industrial needs, ensuring high reproducibility, reduced dye wastage, and enhanced fabric quality. They are compatible with various dye classes, including reactive, disperse, and vat dyes, making them versatile solutions for textile manufacturers seeking superior dyeing performance.",
+    "specs": [
+      {
+        "label": "Thickener Type",
+        "value": "Synthetic Thickener"
+      },
+      {
+        "label": "Suitable Ink Type",
+        "value": "Pigment Printing, Reactive Printing, Disperse Printing, Vat Printing, Khadi Printing"
+      },
+      {
+        "label": "Form",
+        "value": "Powder- Liquid"
+      },
+      {
+        "label": "Viscosity Grade",
+        "value": "High Viscosity"
+      },
+      {
+        "label": "Application Method",
+        "value": "Table Printing, Rotary Screen, Flat Screen"
+      },
+      {
+        "label": "Application Substrate",
+        "value": "Nylon, Polyester, Viscose, Cotton, Cotton Polyester"
+      },
+      {
+        "label": "Packaging Details",
+        "value": "25-50-60-120-220"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854634890162/7746748/dyeing-auxiliaries.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnjq-d64f07e4ea.png",
+      "mxuqnnpu-679a1f4fcb.png",
+      "",
+      ""
+    ],
+    "order": 8,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "e328b4217100",
+    "title": "Dispersing Agents Chemical",
+    "slug": "dispersing-agents-chemical",
+    "categoryId": "817d7607c25f",
+    "price": "185",
+    "unit": "Kg",
+    "usage": "Industrial-Textile",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gum Chemicals offers high-performance dispersing agents designed for various industrial applications, including textile dyeing, pigment dispersion, and coatings. These agents, derived from natural and synthetic polymers, improve particle stability and prevent agglomeration in dispersions, ensuring uniform color and consistency. Ideal for use in high-shear mixing processes, Saku's dispersing agents enhance the efficiency of dyes and pigments, reduce energy consumption, and improve the final product's quality. They are compatible with a wide range of solvents and provide excellent stability across diverse pH levels and temperatures.",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid, Powder"
+      },
+      {
+        "label": "Chemical Type",
+        "value": "Anionic"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635008612/7746748/dispersing-agents-chemical.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnps-5e496f8863.jpg",
+      "mxuqnnu0-4cf9844a5c.jpg",
+      "",
+      ""
+    ],
+    "order": 9,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "488aea8b3fb2",
+    "title": "Dye Fixing Agent",
+    "slug": "dye-fixing-agent",
+    "categoryId": "817d7607c25f",
+    "price": "90",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "",
+    "description": "Avian DFA Improves Wet Fastness And Perspiration Fastness Of Direct Dyes On Cotton, Viscose And Cellulosic. Intermediate Treatment With Avian Dfa Of Reactive Dyeing's And Prints Reduces Bleeding Of Dyestuffs And Staining On Unprinted Ground.",
+    "specs": [
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Brand",
+        "value": "Pacific"
+      },
+      {
+        "label": "Composition",
+        "value": "Polyamine Condensate."
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Cationic"
+      },
+      {
+        "label": "Aspect",
+        "value": "Clear to translucent colourless liquid."
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2853867237548/7746748/dye-fixing-agent.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnsq-0b56c12a28.png",
+      "mxuqnnyg-821fa71e7b.jpg",
+      "",
+      ""
+    ],
+    "order": 10,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "33bf4c7e233b",
+    "title": "Leveling Agent Auxiliaries",
+    "slug": "leveling-agent-auxiliaries",
+    "categoryId": "817d7607c25f",
+    "price": "85",
+    "unit": "Kg",
+    "usage": "Commerical",
+    "packagingSize": "25-50-60-120-220",
+    "description": "The Leveling Agent by Saku Gum Chemicals is a high-performance additive designed to ensure uniform dyeing on various textiles. It effectively prevents dye agglomeration, leading to even color distribution, particularly in challenging fibers like wool, nylon, and polyester. Suitable for a wide range of dyes, including acid, disperse, and reactive dyes, it enhances dye penetration, reduces staining on adjacent fibers, and minimizes dye migration. This agent is easy to use, compatible with various dyeing processes, and helps achieve consistent, high-quality results across different dye batches.",
+    "specs": [
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Dye Type Use",
+        "value": "Reactive Dye, Vat Dye, Disperse Dye"
+      },
+      {
+        "label": "Textile Use",
+        "value": "Viscose, Nylon, Cotton Polyester, Polyester, Cotton"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Re Dyeing, Dyeing, Shade Correction"
+      },
+      {
+        "label": "Electrolyte Stability",
+        "value": "High Electrolyte"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Physical State",
+        "value": "Powder"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635056088/7746748/leveling-agent.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnun-1c43b4dc87.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 11,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "9a1df95d4565",
+    "title": "Washing Off Agent",
+    "slug": "washing-off-agent",
+    "categoryId": "817d7607c25f",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Washing Off Agent",
+    "packagingSize": "25-50-60-120-220",
+    "description": "A Washing Off Agent is a specialized chemical used in the textile industry to remove unfixed dyes and residual chemicals after the dyeing or printing process. It improves color fastness by effectively eliminating surface dyes that could cause staining or fading during subsequent washes. This agent enhances the brightness and vibrancy of the fabric, ensuring a cleaner and more precise finish. Suitable for use with various dyes, including reactive, direct, and disperse dyes, it is a crucial step in achieving high-quality, durable textiles with long-lasting color retention.",
+    "specs": [
+      {
+        "label": "Chemical Type",
+        "value": "Anionic"
+      },
+      {
+        "label": "Form",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Dye Type Use",
+        "value": "Vat Dye, Disperse Dye, Reactive Dye"
+      },
+      {
+        "label": "Textile Use",
+        "value": "Cotton, Cotton Polyester, Viscose, Polyester, Nylon"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "pH Range",
+        "value": "Neutral"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635161148/7746748/washing-off-agent.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnvg-8136246c50.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 12,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "1ee53d03f61e",
+    "title": "Sequestering Agents chemical",
+    "slug": "sequestering-agents-chemical",
+    "categoryId": "817d7607c25f",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "A Sequestering Agent is a vital chemical additive used in textile dyeing and finishing processes to bind and neutralize metal ions like calcium, magnesium, and iron present in water. These metal ions can interfere with dye uptake, leading to uneven coloring or reduced dye efficiency. By effectively chelating these ions, the Sequestering Agent ensures uniform dyeing, prevents scale formation in machinery, and enhances the overall quality of the fabric. It is compatible with a wide range of dyes and processes, helping to maintain optimal dyeing conditions and improving the longevity and vibrancy of the final textile product.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Water Hardness Use",
+        "value": "Medium Hard Water"
+      },
+      {
+        "label": "pH Range",
+        "value": "Neutral"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Finishing, Dyeing, Pre Treatment, Printing"
+      },
+      {
+        "label": "Textile Use",
+        "value": "Nylon, Cotton, Polyester, Cotton Polyester, Viscose"
+      },
+      {
+        "label": "Physical State",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635216448/7746748/sequestering-agents.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnz7-70e9388a98.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 13,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "d666a7b6caff",
+    "title": "Textile Soaping Agent",
+    "slug": "textile-soaping-agent",
+    "categoryId": "817d7607c25f",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Soaping Agents are essential chemicals used in the textile industry to remove unfixed dyes after the dyeing or printing process, particularly with reactive dyes. They enhance color fastness by washing away loose dye molecules that could otherwise cause bleeding, fading, or staining during subsequent washes. These agents work by breaking down and dispersing the dyes, ensuring a cleaner, more vibrant finish. Suitable for various fabric types, Soaping Agents contribute to the longevity and quality of dyed textiles, ensuring consistent and high-quality results in textile processing.",
+    "specs": [
+      {
+        "label": "Chemical Type",
+        "value": "Anionic"
+      },
+      {
+        "label": "Dye Type Use",
+        "value": "Reactive Dye"
+      },
+      {
+        "label": "Textile Use",
+        "value": "Viscose, Cotton, Polyester, Nylon, Cotton Polyester"
+      },
+      {
+        "label": "Foaming",
+        "value": "High Foam"
+      },
+      {
+        "label": "pH Range",
+        "value": "Neutral"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Physical State",
+        "value": "Powder"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635254473/7746748/soaping-agents.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnzi-af217a2cac.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 14,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "d6372124a8cd",
+    "title": "Puff Printing Chemical",
+    "slug": "puff-printing-chemical",
+    "categoryId": "817d7607c25f",
+    "price": "400",
+    "unit": "Kg",
+    "usage": "Industrial Use",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Puff Print Chemicals by Saku Gums Industries are designed for creating raised, 3D effects on textiles. Ideal for cotton, polyester, and blends, these chemicals expand when heated, producing a soft, textured finish. Easy to apply via screen printing, they offer excellent adhesion and durability, ensuring long-lasting designs. Puff Print Chemicals are perfect for fashion and decorative textiles, adding a unique, eye-catching dimension to printed garments.",
+    "specs": [
+      {
+        "label": "Chemical Type",
+        "value": "Binder"
+      },
+      {
+        "label": "Application Industry",
+        "value": "Textile"
+      },
+      {
+        "label": "Purity",
+        "value": "99.9%"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Industrial Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755180233/7746748/puff-printing-chemical.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqno2p-aafec46095.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 15,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "8d9647620738",
+    "title": "Swell Regulating Agent",
+    "slug": "swell-regulating-agent",
+    "categoryId": "817d7607c25f",
+    "price": "95",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "A Swelling Agent is a chemical used in textile processing to increase the fiber's ability to absorb dyes or chemicals by temporarily expanding its structure. This expansion allows for deeper penetration of dyes, resulting in more vibrant and uniform coloration. Swelling Agents are particularly useful in the dyeing of synthetic fibers like polyester, where they help overcome the natural resistance of the fiber to absorb dyes. They are also used in printing and finishing processes to enhance the application of various treatments. This agent ensures better dye uptake, improved color fastness, and superior overall fabric quality.",
+    "specs": [
+      {
+        "label": "Physical State",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635266597/7746748/swelling-agent.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnz8-0fafad9024.jpg",
+      "mxuqno40-6d3d62b8b7.jpg",
+      "",
+      ""
+    ],
+    "order": 16,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "428dc946aaab",
+    "title": "C.SOFT (Highly Emulsified Catatonic Softener)",
+    "slug": "c-soft-highly-emulsified-catatonic-softener",
+    "categoryId": "57a8e9151de1",
+    "price": "50",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "",
+    "description": "The main function of silicone softeners is to enhance the softness and smoothness of fabrics, making them more comfortable to wear and touch. They work by coating the fibers of the fabric with a thin layer of silicone, which helps to reduce friction between them.",
+    "specs": [
+      {
+        "label": "Softener type",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Application stage",
+        "value": "Exhaust"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Suitable fibre",
+        "value": "Polyester"
+      },
+      {
+        "label": "Handle effect",
+        "value": "Soft"
+      },
+      {
+        "label": "Hydrophilicity",
+        "value": "Semi hydrophilic"
+      },
+      {
+        "label": "Color",
+        "value": "Transparent to Translucent"
+      },
+      {
+        "label": "Usage",
+        "value": "Provide Softness"
+      },
+      {
+        "label": "Dosage",
+        "value": "10 - 30 gpl"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnnzr-8d6bb4c4b4.png",
+      "mxuqno52-16de8476f0.jpg",
+      "",
+      ""
+    ],
+    "order": 17,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "4d1f67466647",
+    "title": "Special Textile Softener",
+    "slug": "special-textile-softener",
+    "categoryId": "57a8e9151de1",
+    "price": "165",
+    "unit": "Kg",
+    "usage": "Cast Film",
+    "packagingSize": "60 KGS",
+    "description": "Our firm possesses years of experience in providing Bouncy & Micro Effect Softeners . Based on Pu, it provides effective results and ensures safe usage. Precisely processed under the strict supervision of the chemical analysts, we have been able to bring forth products free from any sort of flaws. A new class of PU functional silicones for exceptional softness and full rich vibrant hand.",
+    "specs": [
+      {
+        "label": "Softener type",
+        "value": "Silicone"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Suitable fibre",
+        "value": "Cotton, Polyester, Denim, Viscose"
+      },
+      {
+        "label": "Handle effect",
+        "value": "Smooth, Very soft, Soft"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Ph Value",
+        "value": "6%"
+      },
+      {
+        "label": "Solid Content",
+        "value": "45%"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno1r-317e3bc371.png",
+      "mxuqno5m-5d4262ffd2.jpg",
+      "",
+      ""
+    ],
+    "order": 18,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "6851eca02a07",
+    "title": "Polyester Whitening Agent",
+    "slug": "polyester-whitening-agent",
+    "categoryId": "57a8e9151de1",
+    "price": "300",
+    "unit": "Kg",
+    "usage": "Polyester Fabric",
+    "packagingSize": "50 kg",
+    "description": "We are manufacturers of Polyester Whitener (commonly known as Polyester White R) based in Surat, Gujarat. We have been able to develop High Concentrate White R with excellent stability and due to nano sized particles, our product gives Excellent Brightness and Shine for very small dosage which is as low as 20-40 gms/100 Kg of goods .",
+    "specs": [
+      {
+        "label": "Product Type",
+        "value": "Optical Whitener"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Application",
+        "value": "Textile"
+      },
+      {
+        "label": "Chemical Type",
+        "value": "Hydrogen Peroxide"
+      },
+      {
+        "label": "Purity",
+        "value": "40 %"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "Packing Size",
+        "value": "50 kg"
+      },
+      {
+        "label": "End Use",
+        "value": "Textile Whitener"
+      },
+      {
+        "label": "CI Name",
+        "value": "199"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Commercial Name",
+        "value": "White R"
+      },
+      {
+        "label": "CAS Number",
+        "value": "13001-38-2"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno3i-815a15f814.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 19,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "15da4fb88564",
+    "title": "De- Foaming Agent",
+    "slug": "de-foaming-agent",
+    "categoryId": "57a8e9151de1",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50 kgs",
+    "description": "Additive 5325 is Active & Effective Defoamer. It is an emulsion of Activated Silicone Oil with blend of proprietary surfactants in Mineral Oil. It doesn't impart surface defect like conventional Silicone based Defoamers. Dose",
+    "specs": [
+      {
+        "label": "Defoamer Type",
+        "value": "Water Based Defoamer"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Brand",
+        "value": "Harmony Additives Private Limited"
+      },
+      {
+        "label": "PH Value",
+        "value": "7"
+      },
+      {
+        "label": "Flash Point",
+        "value": "Greater than 315 deg C"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Diluent",
+        "value": "Cool Water"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoa8-097e864cdb.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 20,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "a33267a25938",
+    "title": "ULTRASIL (Nano Emulsion Based Silicone Softener)",
+    "slug": "ultrasil-nano-emulsion-based-silicone-softener",
+    "categoryId": "57a8e9151de1",
+    "price": "135",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "50 - 60 KGS",
+    "description": "SS-SOF is a micro emulsion of modified amino silicone fluid and environment friendly emulsifier that gives excellent smoothness along with softness, smooth and durable feel and also unique handle.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Specific Gravity",
+        "value": "0.98 kg/m3"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno7z-cd37e72e15.png",
+      "mxuqnobf-26a9e6064f.jpg",
+      "mxuqnoke-216cd0b918.jpg",
+      ""
+    ],
+    "order": 21,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "167db7267471",
+    "title": "SI LIQUID (Cotton whitening Agent)",
+    "slug": "si-liquid-cotton-whitening-agent",
+    "categoryId": "57a8e9151de1",
+    "price": "90",
+    "unit": "Kg",
+    "usage": "COTTON & POLYESTER TEXTILE WHITENING AGENT",
+    "packagingSize": "50 kg",
+    "description": "We are a leading Manufacturer and Supplier of a wide range of Chemical Powder, Chemical Wax, Carbon Black Granules, etc",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Color",
+        "value": "LIGHT YELLOW"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Carboy"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno62-89afec04ec.png",
+      "mxuqno8u-deec045653.jpg",
+      "mxuqnoba-06b0571b02.jpg",
+      ""
+    ],
+    "order": 22,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "eb9f23ab2051",
+    "title": "Guar Gum Derivatives Powder",
+    "slug": "guar-gum-derivatives-powder",
+    "categoryId": "6d34813050f0",
+    "price": "125",
+    "unit": "Kg",
+    "usage": "Industrial Grade",
+    "packagingSize": "50 kg",
+    "description": "Guar Gum Derivatives Powder is also known as gathering bean grows in arid &ndash; subtropical areas spread over north and North West parts of India. Guar Gum Derivatives is cost operative in comparison of other stabilizers and textile printing gum thickeners. Guar Gum is an important ingredient in producing food emulsifier, food additive, food thickener and other guar gum products. India is the largest producer of guar gum products. We have extended too many countries and today there is a lot of demand for Indian guar gum crops, food additives, food thickener and other connected guar gum products.",
+    "specs": [
+      {
+        "label": "Grade",
+        "value": "Industrial Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Brand",
+        "value": "OWN"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "HDPE Bag"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/9282854973/MY-7746748/guar-gum-derivatives-powder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqno4f-e997952ab6.jpg",
+      "mxuqno7x-c8c406e2ac.webp",
+      "mxuqno9m-212e585313.jpg",
+      ""
+    ],
+    "order": 23,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "13f52cf08db2",
+    "title": "Depolymerized Guar Gum Derivatives",
+    "slug": "depolymerized-guar-gum-derivatives",
+    "categoryId": "6d34813050f0",
+    "price": "125",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "50 Kg",
+    "description": "Depolymerized guar gum is obtained from the endosperm of guar polysaccharide and is purely non-ionic in nature. The Depolymerized Guar Gum Derivatives of guar gum process is done with reactors, via the actions of acids, alkalis, oxidation along with the right temperature. It is processed under the supervisions of very experienced professionals using most modern technology to stand up to international standards. Finally our depolymerized guar gum is quality tested and is well-packed so as to retain its quality. Our products are excellent textile thickener with high Viscosity which is very apt for resilient printing. Although it is exclusively ideal for printing on polyester fabric, it is chiefly utilized in disperse dyes, fast dyes as well as acid dyes to print on Cotton fabrics, rayon or acrylic fabrics. Our Depolymerized guar gum can also be utilized in direct as well as alkaline discharge printing. It is also utilized in several textile industries for carpet printing, space dyeing, and continuous dyeing of carpet as well as for printing acrylic blankets. It minimizes warp breakage, decreases the dusting while sizing as well as offers enhanced production. It also lessens the dusting of sizing machine. It also exhibits admirable running properties in flat bed as well as rotary screen printing. Our guar gum is renowned for its efficacy, high purity and very long shelf life. It gives exceptional film forming and is useful as dispersant in addition to thickening when utilized for textile sizing, finishing and printing. It offers high color yield, minimizes colour bleeding also penetrates efficiently in the prints. Features: Minimizes warp breakage Highly viscous for resilient printing Excellent color yield Sharp and level prints Efficiently penetrates in prints Chocking Free Screens First-class wash off quality High purity Applications: Ideal for printing on polyester fabric Use in Printing Cotton, rayon, silk, as well as acrylic fabrics Wool and carpet sizing to enhance their strength Useful as a dispersant and thickening agent for dyes in textile printing Utilized for carpet printing & space dyeing Utilized in continuous dyeing of carpet and for printing acrylic blankets",
+    "specs": [
+      {
+        "label": "Grade",
+        "value": "Industry Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "PP Bag"
+      },
+      {
+        "label": "Color",
+        "value": "Light Yellow"
+      },
+      {
+        "label": "Brand",
+        "value": "Cyamopsis Biotech"
+      },
+      {
+        "label": "Shelf Life",
+        "value": "1 Year"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Moisture",
+        "value": "8 - 10"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno5p-de57552037.jpg",
+      "mxuqno8s-d91aa85b81.jpg",
+      "",
+      ""
+    ],
+    "order": 24,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "c0f32106c597",
+    "title": "Pretreatment Sal (Desizing Agent)",
+    "slug": "pretreatment-sal-desizing-agent",
+    "categoryId": "f3a7aedece1f",
+    "price": "120",
+    "unit": "Kg",
+    "usage": "Textile pre treatment process",
+    "packagingSize": "50",
+    "description": "These chemicals are processed in compliance with international quality standards under the supervision of our skilled chemical engineers.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "carboy"
+      },
+      {
+        "label": "Brand",
+        "value": "Green Tech"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical"
+      },
+      {
+        "label": "Purity",
+        "value": "100 %"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqno6w-f0117f53b9.png",
+      "mxuqnoaz-dd55de43fd.jpg",
+      "",
+      ""
+    ],
+    "order": 25,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "87a8c3fb0f32",
+    "title": "SWL (Wetting Agent)",
+    "slug": "swl-wetting-agent",
+    "categoryId": "f3a7aedece1f",
+    "price": "95",
+    "unit": "Kg",
+    "usage": "Textile",
+    "packagingSize": "50 kg",
+    "description": "wetting agent, chemical substance that increases the spreading and penetrating properties of a liquid by lowering its surface tension&mdash;that is, the tendency of its molecules to adhere to each other. See detergent; surfactant. Also called: surfactant",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Grade",
+        "value": "Industrial Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Purity In %",
+        "value": "99.9%"
+      },
+      {
+        "label": "Color",
+        "value": "Transparent"
+      },
+      {
+        "label": "Packaging Form",
+        "value": "Drum"
+      },
+      {
+        "label": "Payment Mode",
+        "value": "Online& Offline"
+      },
+      {
+        "label": "Product Type",
+        "value": "Wetting Agents For Textiles"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnob4-3ea932e1d2.png",
+      "mxuqnoen-f3190651db.png",
+      "",
+      ""
+    ],
+    "order": 26,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "38be882c907f",
+    "title": "SDI (Sequestering Agent)",
+    "slug": "sdi-sequestering-agent",
+    "categoryId": "f3a7aedece1f",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50 Kg",
+    "description": "Sequestering agents are commonly used for water treatment purposes to reduce water hardness. They combine with calcium, magnesium and other heavy metal ions in hard water to form molecules in which the ions are held so securely (sequestered) that they can no longer react.",
+    "specs": [
+      {
+        "label": "Active Base",
+        "value": "EDTA"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Water Hardness Use",
+        "value": "Medium Hard Water"
+      },
+      {
+        "label": "pH Range",
+        "value": "Neutral"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Brand",
+        "value": "Qualix"
+      },
+      {
+        "label": "Color",
+        "value": "Milky"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Textile fabric"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "HDPE Drum"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnobc-964e244e1b.png",
+      "mxuqnodn-4ff5da2a7d.jpg",
+      "mxuqnofd-1d2d898d6b.jpg",
+      ""
+    ],
+    "order": 27,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "905426ad6b0c",
+    "title": "Sal (Desizing Agent)",
+    "slug": "sal-desizing-agent",
+    "categoryId": "f3a7aedece1f",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "50",
+    "description": "These chemicals are processed in compliance with international quality standards under the supervision of our skilled chemical engineers. Our offered chemicals are broadly appreciated for effectiveness, purity, safe usage and long shelf life. To ensure quality and flawlessness, these chemicals are well-tested on various parameters.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "HDPE Drum"
+      },
+      {
+        "label": "Purity",
+        "value": "100%"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnodl-4163c9fe67.png",
+      "mxuqnohk-0bbaf655bf.jpg",
+      "",
+      ""
+    ],
+    "order": 28,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "2d216217f9bf",
+    "title": "Saitex SQL(Scouring Agent)",
+    "slug": "saitex-sql-scouring-agent",
+    "categoryId": "f3a7aedece1f",
+    "price": "130",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50kg / 200kg",
+    "description": "an effective wetting, penetrating, and scouring agent for oil and grease stains. Suitable for Kandi marks and kitties, both for natural and synthetics fabrics. Also effective at temp below 100 C",
+    "specs": [
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Carboys/ Drum"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Brand",
+        "value": "VITEX"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoe6-579f3e1d06.jpg",
+      "mxuqnog8-ac3d9262db.jpg",
+      "mxuqnokc-9bdf2c17cb.jpg",
+      "mxuqnor5-e947c826e5.jpg"
+    ],
+    "order": 29,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "f0187fbf6184",
+    "title": "Textile Pigment Printing Thickener",
+    "slug": "textile-pigment-printing-thickener",
+    "categoryId": "5b597f8742f3",
+    "price": "180",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "60 - 130 KGS",
+    "description": "Owing to our domain expertise, we are engaged in offering a wide range of Synthetic Reactive Thickener . The provided thickener is processed using high quality chemical compounds with the help of progressive methodology under the supervision of dexterous professionals in tandem with set industry norms. In addition to this, our offered thickener is widely used in dying of clothes. This thickener is carefully checked by our quality experts against several parameters to ensure its quality.",
+    "specs": [
+      {
+        "label": "Thickener Type",
+        "value": "Synthetic Thickener"
+      },
+      {
+        "label": "Suitable Ink Type",
+        "value": "Pigment Printing"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Viscosity Grade",
+        "value": "High Viscosity"
+      },
+      {
+        "label": "Application Method",
+        "value": "Table Printing, Rotary Screen, Flat Screen"
+      },
+      {
+        "label": "Application Substrate",
+        "value": "Cotton, Cotton Polyester"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "Milky White Liquid"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Chemical Composition",
+        "value": "cross-linked acrylic co-polymer"
+      },
+      {
+        "label": "Ph Value",
+        "value": "2 - 4"
+      },
+      {
+        "label": "Purity",
+        "value": "28%"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnocf-46bdc266e3.png",
+      "mxuqnoer-aeddf65236.jpg",
+      "",
+      ""
+    ],
+    "order": 30,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "c39cd3bc001d",
+    "title": "PRINTOL (Printing Modifier gives Softness, Brightness & leveling)",
+    "slug": "printol-printing-modifier-gives-softness-brightness-and-leveling",
+    "categoryId": "5b597f8742f3",
+    "price": "65",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "100 Kgs",
+    "description": "SAITEX THICKSOFT HR (Printing Modifier gives Softness, Brightness & leveling)",
+    "specs": [
+      {
+        "label": "Thickener Type",
+        "value": "Synthetic Thickener"
+      },
+      {
+        "label": "Suitable Ink Type",
+        "value": "Vat Printing, Reactive Printing, Khadi Printing, Pigment Printing, Disperse Printing"
+      },
+      {
+        "label": "Viscosity Grade",
+        "value": "High Viscosity"
+      },
+      {
+        "label": "Application Method",
+        "value": "Flat Screen, Table Printing, Roller Printing, Rotary Screen"
+      },
+      {
+        "label": "Application Substrate",
+        "value": "Viscose, Cotton, Cotton Polyester, Polyester, Nylon"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 Year"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Purity",
+        "value": "Greater Than 95%"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Chemical Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ph Value",
+        "value": "7 - 9"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoga-c98449c623.png",
+      "mxuqnol8-405deb6fac.jpg",
+      "mxuqnoqg-fa6aefd065.jpg",
+      ""
+    ],
+    "order": 31,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "4b5c8b744b7d",
+    "title": "WHITE INK Khadi PASTE (Ink khadi)",
+    "slug": "white-ink-khadi-paste-ink-khadi",
+    "categoryId": "5b597f8742f3",
+    "price": "85",
+    "unit": "Kg",
+    "usage": "Textile industry",
+    "packagingSize": "60 kg",
+    "description": "Manufacturer of a trendy and flawless assortment of Pigment Paste Textile Printing Binders etc Incepted Gujarat India we design these apparels as per current market trends We are a Proprietor company which is actively committed to providing high quality products",
+    "specs": [
+      {
+        "label": "Khadi Type",
+        "value": "White Khadi Paste"
+      },
+      {
+        "label": "Base Polymer",
+        "value": "Acrylic Base"
+      },
+      {
+        "label": "Form",
+        "value": "Paste"
+      },
+      {
+        "label": "Finish Type",
+        "value": "Matt Finish"
+      },
+      {
+        "label": "Applicable Machine Type",
+        "value": "Textile Machine"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "blue carboys"
+      },
+      {
+        "label": "Color",
+        "value": "white"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnohg-2d3a1f2106.png",
+      "mxuqnolb-4f5ecd0b3d.jpg",
+      "",
+      ""
+    ],
+    "order": 32,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "6e3946d44d8a",
+    "title": "Reactive To Reactive Discharge Chemicals",
+    "slug": "reactive-to-reactive-discharge-chemicals",
+    "categoryId": "65c71f11aeaa",
+    "price": "75",
+    "unit": "Kg",
+    "usage": "TEXTILE",
+    "packagingSize": "25 KGS",
+    "description": "Its a new innovation in Textile Printing (Reactive to Reactive Discharge Printing.) Our Discharge Powder helps to discharge reactive P series Brand dyes from Remazole (VS series) type of dyes.",
+    "specs": [
+      {
+        "label": "Reactive System",
+        "value": "Printing Grade"
+      },
+      {
+        "label": "Application",
+        "value": "Exhaust Dyeing"
+      },
+      {
+        "label": "Color",
+        "value": "Brown"
+      },
+      {
+        "label": "Fiber Type",
+        "value": "Viscose, Cotton, Rayon"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Bag"
+      },
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnogy-214a09d045.jpg",
+      "mxuqnold-1de625e5ac.jpg",
+      "mxuqnorh-1a73889567.jpg",
+      "mxuqnp7e-f589b170d1.png"
+    ],
+    "order": 33,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "f25a45067701",
+    "title": "Thermochromic Ink .",
+    "slug": "thermochromic-ink",
+    "categoryId": "9cab520a009f",
+    "price": "3500",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Thermochromic Ink by Saku Gums Industries is a specialized ink that changes color with temperature fluctuations. Ideal for textiles, promotional items, and packaging, this ink adds a dynamic, interactive element to designs. When applied via screen printing or other printing methods, the ink transitions between colors as the temperature changes, offering a visually engaging effect. Durable and versatile, Thermochromic Ink is perfect for creating innovative, temperature-sensitive products.",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Material",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755237833/7746748/thermochromic-ink.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnogv-f00f21ad92.jpg",
+      "",
+      "",
+      ""
+    ],
+    "order": 34,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "fb07619a2253",
+    "title": "Uv Photochromic Ink",
+    "slug": "uv-photochromic-ink",
+    "categoryId": "9cab520a009f",
+    "price": "2900",
+    "unit": "Kg",
+    "usage": "Printing",
+    "packagingSize": "20 Litre",
+    "description": "Photochromic Ink by Saku Gums Industries changes color when exposed to UV light, creating dynamic, light-sensitive designs on textiles. Ideal for garments, accessories, and promotional items, this ink is transparent indoors and reveals vibrant colors outdoors. It can be applied via screen printing on various fabrics, including cotton and polyester. The ink offers excellent wash fastness and durability, making it perfect for creating interactive, eye-catching apparel and innovative fashion designs.",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "Yellow"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Printing Type",
+        "value": "Screen Printing"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755255691/7746748/photochromic-ink.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoji-cf4be67803.jpg",
+      "",
+      "",
+      ""
+    ],
+    "order": 35,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "e6104aa7aba0",
+    "title": "Liquid Printing Binder",
+    "slug": "liquid-printing-binder",
+    "categoryId": "9cab520a009f",
+    "price": "65",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "",
+    "description": "Saku Gums is a trusted manufacturer of high-performance Liquid Printing Binders , specially developed for modern textile and pigment printing applications. Our Liquid Printing Binder is a ready-to-use, water-based acrylic emulsion designed to ensure excellent pigment fixation, vibrant color retention, and superior durability on various textile substrates. This binder offers outstanding film-forming properties, providing excellent adhesion, flexibility, and wash fastness while maintaining a soft hand feel. Suitable for screen, rotary, and flat-bed printing, it is widely used in the production of printed garments, home textiles, and industrial fabrics. Manufactured with a strong focus on environmental safety and quality control, Saku Gums&rsquo; Liquid Printing Binder is free from harmful chemicals like APEO and formaldehyde, making it an eco-friendly choice for sustainable textile processing. Key Features: Excellent pigment binding and print clarity Superior wash, rub, and light fastness Soft, flexible film with a smooth finish Water-based, non-toxic, and eco-friendly formulation Stable viscosity and easy processing across printing methods Applications: Ideal for textile pigment printing on cotton, polyester, blends, and other natural or synthetic fabrics.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Purity",
+        "value": "95%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnojk-bc82c81629.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 36,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "dae0f2e6d6c7",
+    "title": "Printing Binder",
+    "slug": "printing-binder",
+    "categoryId": "9cab520a009f",
+    "price": "70",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "",
+    "description": "Saku Gums is a reputed manufacturer of high-quality Printing Binders , catering to a wide range of applications in textile and paper printing industries. Our binders are specially formulated to provide excellent pigment adhesion, high color fastness, and superior print clarity on various substrates. Developed using advanced emulsion polymerization technology, Saku Gums&rsquo; printing binders offer outstanding film-forming properties, durability, and compatibility with a wide range of pigments and auxiliaries. These binders are ideal for rotary, screen, and flat-bed printing methods and ensure excellent performance across cotton, polyester, viscose, and blended fabrics. With a focus on sustainability and compliance, our binders are eco-friendly, non-toxic, and meet global quality standards. Key Features: Strong pigment binding with excellent fixation Superior wash, rub, and light fastness Soft hand feel and flexible film Stable performance across diverse printing techniques Environmentally safe and non-hazardous formulations Applications: Widely used in pigment printing for textiles, paper, nonwovens, and specialty coating applications.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Purity",
+        "value": "98%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoqj-bf71245733.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 37,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "93b15235666d",
+    "title": "Textile Sizing Agent",
+    "slug": "textile-sizing-agent",
+    "categoryId": "a8c707382d10",
+    "price": "159",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Sizing Agent are essential in the textile industry, applied to yarns before weaving to strengthen them and reduce breakage during the weaving process. These chemicals, typically starch-based or synthetic polymers, form a protective coating on the yarn, improving its tensile strength, smoothness, and resistance to abrasion. Sizing enhances the weaving efficiency by minimizing friction and reducing shedding or fuzz formation. After weaving, the size is removed in a process called desizing, ensuring that the fabric remains soft and absorbent. Sizing Chemicals are crucial for achieving high-quality, durable fabrics and efficient production in textile manufacturing.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Physical State",
+        "value": "Powder"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635409833/7746748/sizing-agent.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnooy-e9f47f46df.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 38,
+    "createdAt": "2026-12-19T18:16:30.895Z"
+  },
+  {
+    "id": "3144dabbc0e9",
+    "title": "Textile Sizing Binder",
+    "slug": "textile-sizing-binder",
+    "categoryId": "a8c707382d10",
+    "price": "80",
+    "unit": "Kg",
+    "usage": "Industrial Use",
+    "packagingSize": "25-50-60-120-220",
+    "description": "A Textile Sizing Binder is a chemical agent used in conjunction with sizing materials to enhance the adhesion of sizing agents to yarns during the weaving process. This binder helps form a cohesive film on the yarn surface, increasing its strength, smoothness, and resistance to abrasion, which reduces breakage and enhances weaving efficiency. By improving the binding of sizing agents, it ensures uniform coverage and consistent performance across different yarn types. After weaving, the binder is easily removed during the desizing process. Textile Sizing Binders are crucial for producing high-quality fabrics and ensuring optimal weaving operations.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635435288/7746748/textile-sizing-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoqe-c38a57d719.jpg",
+      "mxuqnosp-089753f72e.jpg",
+      "",
+      ""
+    ],
+    "order": 39,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "49bf90036a45",
+    "title": "Textile Printing Binder",
+    "slug": "textile-printing-binder",
+    "categoryId": "a8c707382d10",
+    "price": "70",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "",
+    "description": "Saku Gums, a trusted name in specialty chemicals, offers high-quality Textile Printing Binders designed to deliver excellent pigment fixation, color fastness, and fabric softness. Manufactured using advanced polymerization techniques, our binders ensure outstanding performance on a wide range of textiles including cotton, polyester, blends, and viscose. Formulated to meet the diverse requirements of pigment printing applications, Saku Gums' binders provide strong film-forming properties, high wash and rub resistance, and exceptional adhesion to fabric. These eco-friendly and non-toxic binders are compatible with all standard pigment systems and thickeners, making them ideal for rotary, flat-bed, and screen printing processes. Whether for fashion fabrics, home textiles, or industrial printing, our binders are engineered for consistent quality, ease of application, and long-lasting results. Key Features: High binding strength and film clarity Excellent wash and rub fastness Soft hand feel and flexibility Eco-friendly and non-toxic formulation Suitable for all types of pigment printing",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Paste"
+      },
+      {
+        "label": "Purity",
+        "value": "99.9%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Powder"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnopc-a4dd154d1c.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 40,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "ef19820e2385",
+    "title": "Liquid Acrylic Copolymer Thickener",
+    "slug": "liquid-acrylic-copolymer-thickener",
+    "categoryId": "a657ae5aa8dd",
+    "price": "140",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "60 - 130 KGS",
+    "description": "Owing to our domain expertise, we are engaged in offering a wide range of Synthetic Reactive Thickener . The provided thickener is processed using high quality chemical compounds with the help of progressive methodology under the supervision of dexterous professionals in tandem with set industry norms. In addition to this, our offered thickener is widely used in dying of clothes. This thickener is carefully checked by our quality experts against several parameters to ensure its quality. Features: Highly effective.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "Color",
+        "value": "MILKY WHITE"
+      },
+      {
+        "label": "Grade",
+        "value": "TEXTILE GRADE"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Chemical Composition",
+        "value": "cross-linked acrylic co-polymer"
+      },
+      {
+        "label": "Ph Value",
+        "value": "4"
+      },
+      {
+        "label": "Purity",
+        "value": "28%"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnopw-542dd34c37.png",
+      "mxuqnoy1-993460d372.jpg",
+      "",
+      ""
+    ],
+    "order": 41,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "4550f227d1d4",
+    "title": "Textile Auxiliaries Chemicals",
+    "slug": "textile-auxiliaries-chemicals",
+    "categoryId": "a657ae5aa8dd",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Textile Processing",
+    "packagingSize": "",
+    "description": "Saku Gums Industries offers a range of textile auxiliaries chemicals designed to enhance textile processing. Their products include sizing agents, softeners, and dyes, which improve fabric handling, feel, and color. Specifications typically involve low-toxicity, high stability, and effectiveness across various textile types. Technical details emphasize compatibility with existing processes, environmental safety, and adherence to industry standards. For precise formulations and application guidelines, referring to the manufacturer's datasheets and technical documentation is recommended.",
+    "specs": [
+      {
+        "label": "Auxiliary Type",
+        "value": "Pre Treatment"
+      },
+      {
+        "label": "Form",
+        "value": "Powder, Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Application",
+        "value": "Printing, Scouring, Dyeing, Finishing"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Polyester, Viscose, Cotton Blend, Nylon, Cotton, Denim"
+      },
+      {
+        "label": "Process Type",
+        "value": "Continuous"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums-Bags-Bottle"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636061048/7746748/textile-auxiliaries-chemicals.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnot6-53610d7271.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 42,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "34fa4859dc66",
+    "title": "Scouring Agent Textile",
+    "slug": "scouring-agent-textile",
+    "categoryId": "a657ae5aa8dd",
+    "price": "125",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries manufactures various scouring agents for textile applications. These agents are designed to effectively remove impurities such as oils, waxes, and other contaminants from fabrics. They play a crucial role in the pretreatment process of textiles, ensuring better dyeing and finishing results. The company's products are tailored to meet the specific needs of different textile processes, providing enhanced cleaning efficiency and compatibility with various fabric types.",
+    "specs": [
+      {
+        "label": "Function",
+        "value": "Scouring Agent"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Viscose, Polyester, Cotton, Cotton Blend, Denim"
+      },
+      {
+        "label": "Process Type",
+        "value": "Continuous"
+      },
+      {
+        "label": "Foaming",
+        "value": "High Foam"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636071097/7746748/scouring-agent-textile.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoty-3e6dd7a8f6.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 43,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3f1086b5c0af",
+    "title": "Textile Auxiliaries Polymer",
+    "slug": "textile-auxiliaries-polymer",
+    "categoryId": "a657ae5aa8dd",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Textile Processing",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries produces textile auxiliaries using polymers that enhance fabric processing and finishing. Their products include thickening agents, binders, and softeners designed for various textile applications. These polymers offer benefits like improved fabric texture, better dye absorption, and enhanced durability. The technical specifications typically include high viscosity, compatibility with a range of dyes, pH stability, and resistance to washing and light. The products are often customized to meet specific industry standards and environmental regulations, ensuring optimal performance in textile manufacturing processes.",
+    "specs": [
+      {
+        "label": "Polymer Type",
+        "value": "Polyester"
+      },
+      {
+        "label": "Application",
+        "value": "Textile Coating, Finishing"
+      },
+      {
+        "label": "Form",
+        "value": "Powder, Liquid"
+      },
+      {
+        "label": "Solids Content",
+        "value": "50 %"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Glass Transition",
+        "value": "Medium Handle"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636096648/7746748/textile-auxiliaries-polymer.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnow6-3479332e84.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 44,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "8c051c4eb4ea",
+    "title": "Optical Whitening Agent",
+    "slug": "optical-whitening-agent",
+    "categoryId": "a657ae5aa8dd",
+    "price": "350",
+    "unit": "Kg",
+    "usage": "INDUSTRIAL",
+    "packagingSize": "50 kg",
+    "description": "Backed by rich industry experience, we are involved in offering an extensive gamut of Whitening Agent . Processed using optimum grade chemical compounds and cutting-edge techniques at our production unit, this agent is highly acknowledged in the market by our patrons for its balanced composition. The offered agent is thoroughly examined on diverse quality parameters by our quality inspectors in line with set industry standards to avoid any kind of impurity. Features: Free from dust particle Safe to use Stabilized nature Product Description: No Product Name Products Details 3 SAITEX WHITE R: (Optical Brightener) - A Whitening Agent for Polyester It is well-suited to all finishing additives such as dyestuffs, resin and surfactant & offers standard even dyeing. SAITEX WHITE R is tested on every the parameter of quality and is safe to use.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Color",
+        "value": "Green"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "End Use",
+        "value": "Textile Whitener"
+      },
+      {
+        "label": "Is It Eco Friendly",
+        "value": "Yes"
+      },
+      {
+        "label": "Is it customized",
+        "value": "No"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoxj-b7a2fc967d.png",
+      "mxuqnp0w-d88f3ebeb4.png",
+      "mxuqnp49-170cd78ac8.png",
+      "mxuqnpci-5971b6f951.jpg"
+    ],
+    "order": 45,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "9ca51b63255c",
+    "title": "Ot Paste Wetting Agent",
+    "slug": "ot-paste-wetting-agent",
+    "categoryId": "a657ae5aa8dd",
+    "price": "130",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50 kg",
+    "description": "Washing And Dyeing Chemical OT Paste is a specialized thickening agent used in the textile industry, produced by Saku Gums Industries. It is derived from natural polysaccharides, providing excellent viscosity and stability in various textile applications, including printing and dyeing. OT Paste enhances print sharpness, color yield, and penetration. It is easy to disperse in cold water and compatible with a wide range of dyes. The product is eco-friendly, non-toxic, and biodegradable, making it a sustainable choice for textile processing. OT Paste ensures uniform fabric coating and is suitable for both natural and synthetic fibers.",
+    "specs": [
+      {
+        "label": "Function",
+        "value": "Wetting Agent"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Active Matter",
+        "value": "70 %"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Application",
+        "value": "Scouring"
+      },
+      {
+        "label": "Material",
+        "value": "Ot Paste"
+      },
+      {
+        "label": "Form",
+        "value": "Crystals"
+      },
+      {
+        "label": "Solubility",
+        "value": "Water Soluble"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Viscose, Polyester, Cotton"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Type",
+        "value": "Anionic"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnowo-19b9a23edc.png",
+      "mxuqnp25-e0c32513a0.jpg",
+      "mxuqnp6f-39e4885fb1.jpg",
+      ""
+    ],
+    "order": 46,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "b704219069e9",
+    "title": "OT Paste For Textile",
+    "slug": "ot-paste-for-textile",
+    "categoryId": "a657ae5aa8dd",
+    "price": "125",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "OT Paste is a specialized thickening agent used in the textile industry, produced by Saku Gums Industries. It is derived from natural polysaccharides, providing excellent viscosity and stability in various textile applications, including printing and dyeing. OT Paste enhances print sharpness, color yield, and penetration. It is easy to disperse in cold water and compatible with a wide range of dyes. The product is eco-friendly, non-toxic, and biodegradable, making it a sustainable choice for textile processing. OT Paste ensures uniform fabric coating and is suitable for both natural and synthetic fibers.",
+    "specs": [
+      {
+        "label": "Function",
+        "value": "Wetting Agent"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Active Matter",
+        "value": "70 %"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Application",
+        "value": "Printing"
+      },
+      {
+        "label": "Form",
+        "value": "Paste"
+      },
+      {
+        "label": "Solubility",
+        "value": "Water Soluble"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnoxy-5204208a76.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 47,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "1ad307769c79",
+    "title": "Textile Softeners Chemicals",
+    "slug": "textile-softeners-chemicals",
+    "categoryId": "a657ae5aa8dd",
+    "price": "165",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries offers textile softeners with key chemicals such as cationic softeners, silicone emulsions, and non-ionic softeners. These products enhance fabric softness, smoothness, and handle while improving wrinkle recovery. They are suitable for a wide range of textiles, including cotton, polyester, and blends. The softeners are stable in high-shear conditions, have excellent dilution properties, and can be easily incorporated into textile finishing processes. Saku Gums ensures high-quality standards, offering custom formulations based on specific textile requirements.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid-Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnozs-84bc29fdd3.png",
+      "mxuqnp1t-38866c2081.jpg",
+      "mxuqnp5j-31c606ba08.jpg",
+      ""
+    ],
+    "order": 48,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "83a1ffefe2f5",
+    "title": "Green Acid Textile Auxilaries",
+    "slug": "green-acid-textile-auxilaries",
+    "categoryId": "a657ae5aa8dd",
+    "price": "38",
+    "unit": "Kg",
+    "usage": "Textile Processing",
+    "packagingSize": "25/50/60/120/220 KGS",
+    "description": "Green Acid Textile Auxiliaries by Saku Gums Industries are eco-friendly additives used in textile processing. These auxiliaries enhance dye penetration and fixation on various fibers, ensuring vibrant, long-lasting colors. The products are biodegradable, minimizing environmental impact. Key specifications include a pH range of 4.5-5.5, effective at low temperatures, and compatibility with a wide range of dyes. They are designed for use in both batch and continuous dyeing processes. The auxiliaries also improve fabric softness and reduce water and energy consumption, making them ideal for sustainable textile manufacturing.",
+    "specs": [
+      {
+        "label": "Auxiliary Type",
+        "value": "Pre Treatment"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid, Powder"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Application",
+        "value": "Washing"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Polyester, Viscose, Cotton"
+      },
+      {
+        "label": "Process Type",
+        "value": "Pad Dry Cure"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "pH Range",
+        "value": "Neutral"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp05-e248f8964f.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 49,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "771755b76274",
+    "title": "Textile White Printing Khadi Ink Paste",
+    "slug": "textile-white-printing-khadi-ink-paste",
+    "categoryId": "a657ae5aa8dd",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50 KGS",
+    "description": "Pigment Paste Textile Printing Binders etc Incepted at Ahmedabad Gujarat India we design these apparels as per current market trends We are a Proprietor company which is actively committed to providing high quality products",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp2w-85b4fe1efe.png",
+      "mxuqnp8b-f421f22479.jpg",
+      "mxuqnpdt-98996a5611.jpg",
+      ""
+    ],
+    "order": 50,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "ab708ade93b8",
+    "title": "Softener For Pigment Printing",
+    "slug": "softener-for-pigment-printing",
+    "categoryId": "a657ae5aa8dd",
+    "price": "80",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "60 KGS",
+    "description": "We are engaged in offering a wide range of Pigment Printing Softner to our clients. Our range of all products is widely appreciated by our clients.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Grade",
+        "value": "Industrial Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp4d-0fe042b806.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 51,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "9b164dbdd81c",
+    "title": "Reactive Silicone Emulsion",
+    "slug": "reactive-silicone-emulsion",
+    "categoryId": "a657ae5aa8dd",
+    "price": "130",
+    "unit": "Kg",
+    "usage": "INDUSTRIAL",
+    "packagingSize": "",
+    "description": "Product Description: Product Name Products Details SAITEX SILICONE - Amino modified Reactive silicone SAITEX SILICONE offers excellent surface smoothness along with Nano inner Softness. It is very resistant to washing as well as abrasion.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade",
+        "value": "Industrial Grade"
+      },
+      {
+        "label": "Size",
+        "value": "120 KGS"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp3w-dd34137995.png",
+      "mxuqnp92-9ca53ab6a9.jpg",
+      "mxuqnpco-8a9c848f62.jpg",
+      ""
+    ],
+    "order": 52,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "cfc395e2ccb8",
+    "title": "Dyeing Textile Auxiliaries",
+    "slug": "dyeing-textile-auxiliaries",
+    "categoryId": "a657ae5aa8dd",
+    "price": "95",
+    "unit": "Kg",
+    "usage": "Textile Processing",
+    "packagingSize": "",
+    "description": "Saku Gums Industries offers a range of textile auxiliaries for dyeing processes, enhancing dye uptake, color uniformity, and fabric quality. Key products include thickeners, dispersing agents, and leveling agents. These auxiliaries improve dye penetration, stabilize dye baths, and ensure consistent color across various fabric types. Saku Gums emphasizes eco-friendly formulations, ensuring minimal environmental impact. Their products are compatible with a wide range of dyes and fabrics, providing reliable performance in diverse textile applications. Specifications include high viscosity, stability under different pH levels, and low foaming properties, ensuring efficient and effective dyeing processes.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Packaging Details",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin/Make",
+        "value": "Made in India"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636085397/7746748/dyeing-textile-auxiliaries.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp4l-18d95e1b37.jpg",
+      "mxuqnp94-e6dc1865f1.jpg",
+      "",
+      ""
+    ],
+    "order": 53,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "976dd7300471",
+    "title": "Penetrating Agent Auxiliaries",
+    "slug": "penetrating-agent-auxiliaries",
+    "categoryId": "a657ae5aa8dd",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Textile Processing",
+    "packagingSize": "50 Kg",
+    "description": "Saku Gums Industries offers penetrating agent auxiliaries designed to enhance the efficacy of chemical treatments in textile and leather processing. These agents improve the penetration of dyes, chemicals, and other substances into fibers, ensuring uniform application and better results. Their products typically have low surface tension, are compatible with various chemicals, and are stable under different pH levels and temperatures. They are biodegradable, non-toxic, and suitable for eco-friendly processing. Saku Gums Industries provides detailed technical specifications, including pH range, chemical compatibility, and application methods, tailored to meet specific industry requirements.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "pH Value",
+        "value": "7"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industry"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636088933/7746748/penetrating-agent-auxiliaries.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp9o-d69f907517.jpg",
+      "mxuqnpcw-5b2e5e608f.jpg",
+      "",
+      ""
+    ],
+    "order": 54,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "29b409a632af",
+    "title": "Wetting Scouring Agents",
+    "slug": "wetting-scouring-agents",
+    "categoryId": "a657ae5aa8dd",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "50 Kg",
+    "description": "Owing to our expertise in this domain, we are engaged in providing a supreme quality Excellent Scouring Agent . The offered agent is perfectly processed making use of premium grade chemical compounds and contemporary techniques at our laboratories. Apart from this, the provided agent is widely acclaimed by our clients for its precise formulation and effectiveness. This agent is rigorously tested by our quality experts on different parameters of quality in order to ensure its flawless nature. Features: Precisely processed Balanced chemical composition Long shelf life Product Description: No Product Name Products Details 2 SAITEX SPA-10: An Excellent Scouring Agent (All in One Method) SAITEX SPA- 10 has the ability to penetrate into warp yarn very rapidly as well as in large quantity. It has no chemical reactions and has good stability to alkali & caustic agent. It has excellent detergency, rinsability as well as dispersing properties. It has low toxicity.",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "Yellow"
+      },
+      {
+        "label": "Brand",
+        "value": "Green Tech"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Bottle"
+      },
+      {
+        "label": "Ph Value",
+        "value": "6.0 to 8.0"
+      },
+      {
+        "label": "Purity",
+        "value": "100%"
+      },
+      {
+        "label": "Solubility",
+        "value": "Good In water"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpb0-8c3acf70bb.png",
+      "mxuqnped-2a9a7911fd.jpg",
+      "mxuqnpi4-103827f188.jpg",
+      ""
+    ],
+    "order": 55,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3d11b5cf3580",
+    "title": "Sodium Alginate Textile Grade",
+    "slug": "sodium-alginate-textile-grade",
+    "categoryId": "ff1d142669d9",
+    "price": "300",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "",
+    "description": "Sodium Alginate is used as an active dyestuff which is superior to starch, guar gum and other thickening agents Used in textile printing. It provides extra smoothness , enhances color value , and gives extra Brilliancy.",
+    "specs": [
+      {
+        "label": "Grade Standard",
+        "value": "Chemical Grade"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Bag"
+      },
+      {
+        "label": "Colour",
+        "value": "Light Yellow"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp8a-b4ada76906.jpg",
+      "mxuqnpbo-1e42ed2fb6.jpg",
+      "mxuqnpfq-a12ef1e239.jpg",
+      "mxuqnply-b7c069608e.png"
+    ],
+    "order": 56,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "7704ffd50399",
+    "title": "Liquid Soft Acrylic Binder",
+    "slug": "liquid-soft-acrylic-binder",
+    "categoryId": "ff1d142669d9",
+    "price": "70",
+    "unit": "Kg",
+    "usage": "Textiles, Paints & Coatings",
+    "packagingSize": "50 kg",
+    "description": "Saku Gums presents a premium-grade Liquid Soft Acrylic Binder , designed to deliver exceptional softness, flexibility, and durability in textile pigment printing applications. Formulated using advanced acrylic emulsion technology, this binder ensures excellent film formation and pigment adhesion while maintaining a superior soft hand feel on all types of fabrics. Our Liquid Soft Acrylic Binder is ideal for high-performance printing on cotton, polyester, blended fabrics, and nonwovens. It offers outstanding fastness properties including wash, rub, and light fastness, making it suitable for both fashion and home textile applications. The binder is compatible with a wide range of pigments, thickeners, and printing auxiliaries, providing excellent print sharpness and clarity. Environmentally friendly and free from harmful chemicals, Saku Gums&rsquo; binder meets global safety and quality standards for sustainable textile production. Key Features: Superior softness and fabric flexibility Excellent pigment fixation and film clarity High wash, rub, and light fastness Non-toxic, eco-friendly, and APEO-free Stable performance across various printing techniques Applications: Used in textile pigment printing for garments, home textiles, promotional fabrics, and soft-finish applications where a smooth, durable print is essential.",
+    "specs": [
+      {
+        "label": "Polymer Type",
+        "value": "Silicone Acrylic"
+      },
+      {
+        "label": "Solid Content (%)",
+        "value": "30% to 40%"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Bucket"
+      },
+      {
+        "label": "Application Industry",
+        "value": "textile"
+      },
+      {
+        "label": "Brand",
+        "value": "saku"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnp9b-b59a658979.jpg",
+      "mxuqnpc9-47e6d9e1b7.jpg",
+      "mxuqnpfi-43a74431e5.jpg",
+      ""
+    ],
+    "order": 57,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "e475b9e9f522",
+    "title": "Gold Printing Binder",
+    "slug": "gold-printing-binder",
+    "categoryId": "ff1d142669d9",
+    "price": "85",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "60 - 130 Kgs",
+    "description": "Gold binder is a textile adhesive used to create patterns and motifs. It's designed to bind gold bronze particles to create a glossy, lustrous surface finish. Gold binder is used for printing gold and silver on textiles. Textile binders form a matrix to trap pigment particles.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Application",
+        "value": "Textile Industrial use"
+      },
+      {
+        "label": "Color",
+        "value": "Milky White"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854565938297/7746748/gold-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpen-85e31dd84f.png",
+      "mxuqnpg0-889f97b89f.jpg",
+      "mxuqnpic-2508eef335.jpg",
+      ""
+    ],
+    "order": 58,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "ae02070fb2cb",
+    "title": "Textile Additive chemicals",
+    "slug": "textile-additive-chemicals",
+    "categoryId": "ff1d142669d9",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "A textile additive is a chemical substance added during the manufacturing or finishing processes to enhance the properties of textiles. These additives can impart various functionalities such as improved softness, durability, water repellency, flame resistance, and antimicrobial properties. They also aid in processes like dyeing, printing, and fabric conditioning. Textile additives include softeners, UV absorbers, flame retardants, anti-static agents, and moisture management finishes. The selection of specific additives depends on the desired end-use of the fabric, environmental regulations, and consumer demands. Proper application ensures the textiles meet performance standards while maintaining their aesthetic and tactile qualities.",
+    "specs": [
+      {
+        "label": "Chemical Function",
+        "value": "Enzyme"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Form",
+        "value": "Powder-Liduid"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Finishing, Pretreatment, Dyeing, Printing"
+      },
+      {
+        "label": "Fiber Compatibility",
+        "value": "Cotton, Nylon, Polyester"
+      },
+      {
+        "label": "pH Range",
+        "value": "6–8"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635835855/7746748/textile-additive.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnph6-d289f2a95b.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 59,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3375f3f254bb",
+    "title": "Textile Pretreatment Chemicals",
+    "slug": "textile-pretreatment-chemicals",
+    "categoryId": "ff1d142669d9",
+    "price": "250",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Textile Pretreatment Chemicals are essential in preparing fabrics for dyeing, printing, and finishing processes. These chemicals are used to clean and condition the fabric, removing impurities such as oils, waxes, dirt, and natural pigments that can interfere with subsequent treatments. Key pretreatment chemicals include scouring agents, bleaching agents, and desizing agents. They ensure the fabric has an even, absorbent surface, enhancing the effectiveness of dyes and finishes. Pretreatment is crucial for achieving consistent color, optimal fabric performance, and high-quality final products, making these chemicals a foundational step in the textile manufacturing process.",
+    "specs": [
+      {
+        "label": "Chemical Function",
+        "value": "Enzyme Desizer"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid-Powder"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Scouring, Desizing"
+      },
+      {
+        "label": "Fiber Compatibility",
+        "value": "Blends, Silk, Polyester, Cotton"
+      },
+      {
+        "label": "pH Range",
+        "value": "4–6"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635795855/7746748/textile-pretreatment-chemicals.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnph8-d2f91fb536.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 60,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "00c97674d2cd",
+    "title": "Textile Gold Binder",
+    "slug": "textile-gold-binder",
+    "categoryId": "ff1d142669d9",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "60 - 130 kgs",
+    "description": "Gold binder is a textile adhesive used to create patterns and motifs. It's designed to bind gold bronze particles to create a glossy, lustrous surface finish. Gold binder is used for printing gold and silver on textiles. Textile binders form a matrix to trap pigment particles.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums"
+      },
+      {
+        "label": "Material",
+        "value": "Acrylic"
+      },
+      {
+        "label": "Ph Value",
+        "value": "9 ph"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Application",
+        "value": "Textile use"
+      },
+      {
+        "label": "Color",
+        "value": "Milky White"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854566037148/7746748/textile-gold-binder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpir-2e2475dc9e.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 61,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "9c631a0ac993",
+    "title": "Emulsifier For Textile",
+    "slug": "emulsifier-for-textile",
+    "categoryId": "ff1d142669d9",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "A Textile Emulsifier is a chemical agent used to stabilize mixtures of oil and water-based substances in various textile processes. It enables the uniform distribution of oils, waxes, and other hydrophobic chemicals in water, creating stable emulsions that can be easily applied to fabrics. Emulsifiers are crucial in textile finishing, dyeing, and printing, where they help achieve consistent and even application of finishes, dyes, and softeners. By improving the compatibility of different chemical components, Textile Emulsifiers enhance the efficiency and effectiveness of processing treatments, leading to higher quality and more uniform textile products.",
+    "specs": [
+      {
+        "label": "Emulsifier Type",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Form",
+        "value": "Powder-Liduid"
+      },
+      {
+        "label": "Application",
+        "value": "Oil Emulsifier"
+      },
+      {
+        "label": "Active Content",
+        "value": "30–40%"
+      },
+      {
+        "label": "HLB Range",
+        "value": "8–10"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635778230/7746748/textile-emulsifier.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpiu-e45217614b.png",
+      "mxuqnpo0-1dca6588f4.jpg",
+      "",
+      ""
+    ],
+    "order": 62,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "abd6f9a5a92e",
+    "title": "Textile Pigment Printing Binder",
+    "slug": "textile-pigment-printing-binder-2",
+    "categoryId": "ff1d142669d9",
+    "price": "68",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "220 KGS",
+    "description": "\" Emulsifier For Pigment,Liquid Cationic Surfactant etc. The range of products offered by us is of premium quality that boasts of client's confidence. We consider passing each and every finished product through stringent product inspection processes, in order to ensure that deliveries made at our client's end, are absolutely flawless.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Emulsion"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "DRUM"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Viscosity",
+        "value": "5000-8000 cPs"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Color",
+        "value": "MILKY WHITE"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "TEXTILE GRADE"
+      },
+      {
+        "label": "Type",
+        "value": "Textile Pigment Binder"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpm5-481f94a8b9.png",
+      "mxuqnpor-303dbec8bc.jpg",
+      "mxuqnps5-98f9ae4029.jpg",
+      ""
+    ],
+    "order": 63,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "4718dcfadda1",
+    "title": "Pva Emulsion .",
+    "slug": "pva-emulsion",
+    "categoryId": "ff1d142669d9",
+    "price": "57",
+    "unit": "Kg",
+    "usage": "Textile Industrial Usage",
+    "packagingSize": "200 kg",
+    "description": "Saku Gums Industries offers PVA Emulsion products designed for various applications. Their PVA emulsions are known for high bonding strength, flexibility, and durability. Typically, they are used in adhesives, paints, and coatings. Key specifications include a solid content of around 45-55%, a pH range of 4-6, and low viscosity for easy application. The emulsions are water-based, ensuring low environmental impact and ease of cleanup. They provide excellent film-forming properties and resistance to yellowing over time. For precise technical details, it is best to consult the product datasheet or contact Saku Gums Industries directly.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Textile Grade"
+      },
+      {
+        "label": "Is it Eco Friendly",
+        "value": "Yes"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpn3-7055e47145.png",
+      "mxuqnpr2-d28aee3045.jpg",
+      "mxuqnpt7-c02b9c36db.jpg",
+      ""
+    ],
+    "order": 64,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "1b77007bb7ec",
+    "title": "Textile Binder .",
+    "slug": "textile-binder",
+    "categoryId": "ff1d142669d9",
+    "price": "72",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "50kg",
+    "description": "Saku Gums is a leading manufacturer of high-performance Textile Binders , engineered to meet the evolving needs of the textile printing and finishing industry. Our binders are specially formulated to provide excellent adhesion of pigments to fabric, ensuring superior wash durability, color fastness, and softness. Manufactured with precision using advanced emulsion polymerization techniques, Saku Gums&rsquo; textile binders are ideal for a wide range of applications including pigment printing, flock printing, and specialty coatings. Our products are designed to offer excellent compatibility with thickeners, pigments, and other additives, making them highly suitable for rotary, flat-bed, and screen printing systems. With a strong focus on quality, consistency, and environmental safety, Saku Gums&rsquo; binders are free from harmful substances and comply with international textile standards. Key Features: Superior binding strength for pigment fixation Excellent wash and rub resistance Soft, flexible finish with good fabric hand feel Non-toxic and eco-friendly formulation Consistent performance across various textile substrates",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "drum"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpix-ac075ac789.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 65,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "61fc65066ad1",
+    "title": "thickeners for pigment printing",
+    "slug": "thickeners-for-pigment-printing",
+    "categoryId": "ff1d142669d9",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "100 kg",
+    "description": "Saku Gums is a leading manufacturer of high-quality Thickeners for Pigment Printing , specially formulated to provide optimal viscosity control, print definition, and color yield in textile printing applications. Our thickeners are designed to ensure smooth and consistent paste preparation, offering excellent stability and compatibility with a wide range of pigments, binders, and additives. Manufactured using advanced polymer technology, Saku Gums&rsquo; thickeners provide superior rheological properties, allowing for precise control during rotary, flat-bed, and screen printing processes. They enhance the sharpness of prints, prevent bleeding, and contribute to even ink distribution across the fabric. Our eco-friendly, non-toxic thickeners are suitable for various textile substrates including cotton, polyester, viscose, and their blends, ensuring consistent performance and high-quality results. Key Features: Excellent viscosity control and paste stability Sharp print edges and smooth flow High pigment compatibility and dispersion Non-toxic, APEO-free, and environmentally safe Suitable for all types of textile printing machines Applications: Ideal for pigment printing on garments, home textiles, furnishings, and technical fabrics.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "bucket"
+      },
+      {
+        "label": "Color",
+        "value": "multicolor"
+      },
+      {
+        "label": "Brand",
+        "value": "saku"
+      },
+      {
+        "label": "Purity",
+        "value": "95%"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnplc-0bc107e2e4.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 66,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "2aff6f2e5cec",
+    "title": "Acrylic Printing Thickeners, Khadi Thickener",
+    "slug": "acrylic-printing-thickeners-khadi-thickener",
+    "categoryId": "ff1d142669d9",
+    "price": "240",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "50 KG",
+    "description": "Acrylic Printing Thickeners / Khadi Thickener by Saku Gums Saku Gums is a reputed manufacturer of Acrylic Printing Thickeners , also known as Khadi Thickeners , designed specifically for textile pigment and khadi printing applications. Formulated using advanced acrylic polymer technology, these thickeners provide excellent viscosity, stability, and print clarity on a wide range of fabrics. Our Khadi Thickener ensures smooth flow, easy handling, and consistent performance across rotary, screen, and flat-bed printing systems. It offers outstanding color development, sharpness, and excellent binding with pigment and binder combinations. Widely used for high-opacity khadi printing on cotton, polyester, and blends, this thickener ensures a bright and bold print finish. Saku Gums&rsquo; acrylic thickeners are free from harmful substances, APEO-free, and compliant with global textile standards, making them ideal for eco-conscious production. Key Features: Excellent viscosity control and paste stability Smooth flow for uniform print application High opacity and color vibrancy in khadi printing Compatible with all pigment and binder systems Non-toxic, APEO-free, and environmentally safe Applications: Ideal for Khadi and pigment printing on cotton, polyester, and blended textiles in garments, home furnishings, and decorative fabrics.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "50 KG"
+      },
+      {
+        "label": "Color",
+        "value": "MULTICOLOR"
+      },
+      {
+        "label": "Brand",
+        "value": "SAKU"
+      },
+      {
+        "label": "Form",
+        "value": "lIQUID"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnppt-61fb31d57f.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 67,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "9829c2c37edc",
+    "title": "Textile Pigment Binder",
+    "slug": "textile-pigment-binder",
+    "categoryId": "ff1d142669d9",
+    "price": "65",
+    "unit": "Kg",
+    "usage": "Textile",
+    "packagingSize": "25 Kg",
+    "description": "A Textile Pigment Binder is a chemical substance added during the manufacturing or finishing processes to enhance the properties of textiles. These additives can impart various functionalities such as improved softness, durability, water repellency, flame resistance, and antimicrobial properties. They also aid in processes like dyeing, printing, and fabric conditioning. Textile additives include softeners, UV absorbers, flame retardants, anti-static agents, and moisture management finishes. The selection of specific additives depends on the desired end-use of the fabric, environmental regulations, and consumer demands. Proper application ensures the textiles meet performance standards while maintaining their aesthetic and tactile qualities.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Purity",
+        "value": "100%"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Loose"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpsp-c212e843b3.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 68,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "f81a260ab30b",
+    "title": "Printing Binder Chemical",
+    "slug": "printing-binder-chemical",
+    "categoryId": "ff1d142669d9",
+    "price": "65",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "",
+    "description": "Saku Gums is a trusted manufacturer of high-quality Printing Binder Chemicals, specially developed for use in textile pigment printing applications. Our binders are formulated using advanced polymer technologies to ensure excellent film-forming properties, superior fastness, and vibrant color retention on a wide range of fabrics. These binders provide outstanding adhesion between pigments and fabric surfaces, resulting in a soft, durable, and wash-resistant finish. Ideal for use in rotary, flatbed, and screen printing, Saku Gums' Printing Binder Chemicals offer high viscosity stability, minimal foaming, and compatibility with various thickeners and auxiliaries. Key Features: Excellent binding strength and color fastness Soft hand feel and flexible film formation High wash, rub, and light fastness Compatible with all pigment emulsions Eco-friendly and APEO/NPEO-free formulations Backed by consistent quality and tailored solutions, Saku Gums continues to serve leading textile printing industries with reliable and performance-driven printing binder chemicals.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Purity",
+        "value": "98%"
+      },
+      {
+        "label": "Physical State",
+        "value": "Liquid"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnps1-e5eb4a38c7.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 69,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "fe0ed863ca0a",
+    "title": "Desizing Enzyme Textile Chemical",
+    "slug": "desizing-enzyme-textile-chemical",
+    "categoryId": "c75ac786cfb7",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Desizing Enzyme by Saku Gums Industries is a specialized enzyme formulation used to remove sizing agents from fabrics after weaving. It effectively breaks down starch-based sizes, ensuring thorough desizing without damaging the fabric. This enzyme works efficiently at mild temperatures, reducing processing time and energy consumption. It is ideal for preparing fabrics for subsequent dyeing and finishing processes, ensuring better color penetration and a cleaner, softer fabric finish.",
+    "specs": [
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Product Name",
+        "value": "Desizing Enzyme"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpo2-60eb537049.jpg",
+      "mxuqnpru-c312358918.jpg",
+      "mxuqnpu5-fb73dc18b2.jpg",
+      "mxuqnpwy-3d2b428a50.jpg"
+    ],
+    "order": 70,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "f2cd843917c6",
+    "title": "Denim Enzyme Washing",
+    "slug": "denim-enzyme-washing",
+    "categoryId": "c75ac786cfb7",
+    "price": "650",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "25 to 220 Kgs",
+    "description": "Denim Enzyme Washing by Saku Gums Industries is a specialized process using enzymes to create a soft, worn-in look on denim while preserving fabric integrity. The enzymes selectively break down the cellulose fibers, removing surface indigo and achieving a natural fade without harsh chemicals. This eco-friendly method enhances fabric softness and texture, resulting in high-quality, durable denim with a vintage aesthetic. Ideal for achieving consistent, high-end finishes in denim production.",
+    "specs": [
+      {
+        "label": "Door Delivery",
+        "value": "Yes"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Product Name",
+        "value": "Denim Enzyme Washing"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854648204530/7746748/denim-enzyme-washing.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnprp-f20559a6c9.jpg",
+      "",
+      "",
+      ""
+    ],
+    "order": 71,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "c4bd9e68a647",
+    "title": "Textile Finishing Chemicals",
+    "slug": "textile-finishing-chemicals",
+    "categoryId": "c9a5c691b2da",
+    "price": "160",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Textile Finishing Chemicals are specialized agents used to enhance the final properties and appearance of fabrics after weaving or knitting. These chemicals provide various functional benefits such as softness, wrinkle resistance, water repellency, flame retardancy, and antimicrobial protection. They can also improve fabric durability, colorfastness, and handle. Finishing chemicals are applied through processes like padding, coating, or spraying, tailored to the specific needs of the fabric. They play a critical role in determining the performance, comfort, and aesthetic appeal of the final textile product, making them essential for achieving high-quality, value-added fabrics in the textile industry.",
+    "specs": [
+      {
+        "label": "Chemical Function",
+        "value": "Softener"
+      },
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Nonionic"
+      },
+      {
+        "label": "Fiber Compatibility",
+        "value": "Viscose, Polyester, Cotton Polyester, Cotton, Nylon, Denim"
+      },
+      {
+        "label": "Application Method",
+        "value": "Coating, Padding"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Finishing, Dyeing, Pretreatment, Printing"
+      },
+      {
+        "label": "Purity",
+        "value": "99%"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635444630/7746748/textile-finishing-chemicals.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnps3-184e47d6dd.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 72,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3b8bd207aaaa",
+    "title": "Textile Stiffening Agent",
+    "slug": "textile-stiffening-agent",
+    "categoryId": "c9a5c691b2da",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Stiffening Agents are chemicals used in textile processing to impart rigidity and structure to fabrics, enhancing their shape retention and durability. These agents are typically applied to fabrics like collars, cuffs, or decorative textiles where a firm hand is desired. By bonding with the fibers, Stiffening Agents create a stiff, crisp finish that resists wrinkling and deformation. They can be used on natural or synthetic fibers and are often applied during the finishing stage. Stiffening Agents are essential for producing textiles with specific aesthetic and functional properties, ensuring they maintain their intended form and appearance over time.",
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Chemical"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635457712/7746748/stiffening-agents.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnptr-b8dcbf9780.jpg",
+      "",
+      "",
+      ""
+    ],
+    "order": 73,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "f3b3878c53da",
+    "title": "Textile Finishing Agents",
+    "slug": "textile-finishing-agents",
+    "categoryId": "c9a5c691b2da",
+    "price": "100",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Textile Finishing Agents are specialized agents used to enhance the final properties and appearance of fabrics after weaving or knitting. These chemicals provide various functional benefits such as softness, wrinkle resistance, water repellency, flame retardancy, and antimicrobial protection. They can also improve fabric durability, colorfastness, and handle. Finishing chemicals are applied through processes like padding, coating, or spraying, tailored to the specific needs of the fabric. They play a critical role in determining the performance, comfort, and aesthetic appeal of the final textile product, making them essential for achieving high-quality, value-added fabrics in the textile industry.",
+    "specs": [
+      {
+        "label": "Finish Type",
+        "value": "Softener"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Cationic"
+      },
+      {
+        "label": "Suitable Fiber",
+        "value": "Polyester, Viscose, Cotton, Cotton Polyester, Denim"
+      },
+      {
+        "label": "Application Method",
+        "value": "Spraying, Coating, Padding"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Printing, Dyeing, Finishing, Washing"
+      },
+      {
+        "label": "Material",
+        "value": "Chemical"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpyh-9415bd25ca.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 74,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "b98bf7061181",
+    "title": "Textile Printing Thickener",
+    "slug": "textile-printing-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "195",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "A textile printing thickener is a substance used to increase the viscosity of printing pastes, ensuring precise and consistent application of dyes or pigments onto fabrics. Typically based on natural or synthetic polymers, thickeners like alginates, guar gum, or acrylics stabilize the print paste, preventing color bleed and improving print definition. Specifications include viscosity, pH stability, compatibility with various dyes, and ease of washing out after printing. The thickener must also maintain print paste homogeneity, provide good screen flow, and be environmentally compliant. Proper selection enhances the sharpness, brightness, and durability of printed designs on textiles.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid-powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635876655/7746748/textile-printing-thickener.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpue-42c3a2367a.jpg",
+      "mxuqnpyr-e2d3fbe8b5.jpg",
+      "mxuqnq3p-daaf1cef37.jpg",
+      "mxuqnq71-ee9f2cd560.jpg"
+    ],
+    "order": 75,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "b24c452c8c06",
+    "title": "Acrylic Printing Thickeners",
+    "slug": "acrylic-printing-thickeners",
+    "categoryId": "8a19945ce7ed",
+    "price": "140",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Pigment Thickener for textile printing by Saku Gums Industries is a high-quality auxiliary product designed to enhance the softness and hand feel of fabrics. It is compatible with various pigment printing applications. The product is water-based, ensuring easy mixing and application. It improves the durability of prints while maintaining the fabric's natural texture. It is suitable for cotton, polyester, and blends, providing excellent softness without affecting color vibrancy. Recommended usage is 10-15% based on the total print paste, with curing at 150-160&deg;C for optimal results. Ensure proper storage in cool, dry conditions to maintain product efficacy.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Color",
+        "value": "Milky White Liquid"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Chemical Composition",
+        "value": "cross-linked acrylic co-polymer"
+      },
+      {
+        "label": "Ph Value",
+        "value": "2 - 4"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636054697/7746748/pigment-softener-textile-printing.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpyd-571a28dbba.png",
+      "mxuqnq24-1d8240a65b.jpg",
+      "mxuqnq41-4ceaff0e4c.jpg",
+      ""
+    ],
+    "order": 76,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3599645c6a04",
+    "title": "Textile Reactive Thickener",
+    "slug": "textile-reactive-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "210",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Reactive thickeners are specialized agents used in textile printing, particularly with reactive dyes. They enhance the viscosity of the dye paste, ensuring precise and uniform application on fabrics. Typically based on synthetic or natural polymers, reactive thickeners provide excellent color yield, sharp print definition, and consistent performance during the printing process. Key specifications include high viscosity, compatibility with reactive dyes, ease of wash-off, and minimal impact on the fabric's feel. They should be stable under varying pH and temperature conditions and offer good storage stability to maintain performance over time.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpym-224b1c7479.png",
+      "mxuqnq3u-bb53bc95fa.jpg",
+      "",
+      ""
+    ],
+    "order": 77,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "d500122bd28a",
+    "title": "Liquid Reactive Printing Thickener",
+    "slug": "liquid-reactive-printing-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "210",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "60 - 130 KGS",
+    "description": "Owing to our experience, we have been successful in catering to the requirements of our esteemed clients by offering a quality approved range of Reactive Dyes Printing Thickeners. Formulated using optimum quality ingredients, these thickeners are known for offering sharp printing on the fabric. In addition to this, the thickeners offered by us are appreciated for providing excellent color yield and brightness and better hand feel then normal printing gums. Reactive Printing Thickener",
+    "specs": [
+      {
+        "label": "Thickener Type",
+        "value": "Synthetic Thickener"
+      },
+      {
+        "label": "Suitable Ink Type",
+        "value": "Pigment Printing, Disperse Printing, Khadi Printing, Reactive Printing"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Viscosity Grade",
+        "value": "High Viscosity"
+      },
+      {
+        "label": "Application Method",
+        "value": "Table Printing, Flat Screen, Rotary Screen"
+      },
+      {
+        "label": "Application Substrate",
+        "value": "Polyester, Cotton Polyester, Viscose, Nylon, Cotton"
+      },
+      {
+        "label": "Applicable Machine Type",
+        "value": "Textile"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drum"
+      },
+      {
+        "label": "Color",
+        "value": "Light Brownish"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpyp-8d7590eb44.png",
+      "mxuqnq3r-ebe9938efb.jpg",
+      "",
+      ""
+    ],
+    "order": 78,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "356c03291e6d",
+    "title": "Pigment Thickener",
+    "slug": "pigment-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "143",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Avail from us an excellent range of Pigment Printing Thickener . These thickeners provide sharp printing on the fabric and are free from formaldehyde and kerosene. Moreover, the chemicals offered by us are known for providing excellent color yield, brightness and better hand feel then normal printing gums. Moreover, the chemicals offered by us are also tested on various parameters so as to ensure their effectiveness and adherence with international standards and norms.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635979091/7746748/pigment-thickener.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpxf-17a23bf7cc.jpg",
+      "mxuqnq14-0a96cae6c7.jpg",
+      "mxuqnq2p-3e0a26b1c5.jpg",
+      "mxuqnq5u-4ff37ca7e1.jpg"
+    ],
+    "order": 79,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "88760260044f",
+    "title": "Reactive Printing Thickener",
+    "slug": "reactive-printing-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "230",
+    "unit": "Kg",
+    "usage": "TEXTILE",
+    "packagingSize": "60 - 130 KGS",
+    "description": "Owing to our experience, we have been successful in catering to the requirements of our esteemed clients by offering a quality approved range of Reactive Dyes Printing Thickeners. Formulated using optimum quality ingredients, these thickeners are known for offering sharp printing on the fabric. In addition to this, the thickeners offered by us are appreciated for providing excellent color yield and brightness and better hand feel then normal printing gums. Reactive Printing Thickener is Used in Printing of Procion,Reactive,P-Series Etc. Colours. It Give Best Results & Best Softness in Clothes like Rayon,Cambric,Cotton Etc. Reactive Printing Thickener",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Carboys"
+      },
+      {
+        "label": "Color",
+        "value": "light Brownish"
+      },
+      {
+        "label": "Grade",
+        "value": "Textile Grade"
+      },
+      {
+        "label": "Chemical Composition",
+        "value": "Acrylic copolymer"
+      },
+      {
+        "label": "Ph Value",
+        "value": "7 +/- 1"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnpye-67ccd98b17.jpg",
+      "mxuqnqa8-96ad599834.jpg",
+      "mxuqnqdq-26fbea5db3.jpg",
+      "mxuqnqhs-e1941fc252.jpg"
+    ],
+    "order": 80,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "d27fcdf9518b",
+    "title": "Textile Printing Chemicals",
+    "slug": "textile-printing-chemicals",
+    "categoryId": "8a19945ce7ed",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Textile printing chemicals include dyes, pigments, thickeners, binders, and auxiliary agents used to create patterns on fabrics. Dyes and pigments provide color, with reactive dyes used for cotton and disperse dyes for synthetics. Thickeners, often based on starch or synthetic polymers, ensure print sharpness by controlling dye viscosity. Binders fix pigments on fabric, ensuring wash and rub fastness. Auxiliaries like urea and acids optimize dye uptake and stability. Specifications focus on pH, viscosity, particle size, and environmental compliance. Proper formulation and application of these chemicals are critical for achieving vibrant, durable, and precise prints on various textile substrates.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder-Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635858948/7746748/textile-printing-chemicals.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq2q-f920c7cdc9.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 81,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "40857fd059fa",
+    "title": "Textile Synthetic Thickeners",
+    "slug": "textile-synthetic-thickeners",
+    "categoryId": "8a19945ce7ed",
+    "price": "150",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Synthetic thickeners are high-performance, polymer-based agents used in textile printing and coating processes to control viscosity. They offer advantages over natural thickeners by providing consistent thickening, better color yield, and ease of use. Synthetic thickeners typically come as anionic, non-ionic, or cationic types, with the choice depending on the system&rsquo;s pH and the desired effect. Key specifications include high viscosity at low concentrations, shear stability, compatibility with dyes and binders, and ease of dispersion in water. They also reduce fabric penetration, enabling sharp prints and vibrant colors, and are compatible with various textile substrates.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid - Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Grade Standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635927062/7746748/synthetic-thickener.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq3h-dfda9090f9.jpg",
+      "mxuqnq6m-4fff4bbfc3.jpg",
+      "mxuqnq8m-33bd1106e1.jpg",
+      ""
+    ],
+    "order": 82,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "a1dd8362b8c7",
+    "title": "Textile Khadi Powder",
+    "slug": "textile-khadi-powder",
+    "categoryId": "8a19945ce7ed",
+    "price": "55",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Khadi powder, derived from natural cotton, is a finely milled substance used in cosmetic and skincare formulations. It is known for its purity, being free from synthetic chemicals, and is often utilized in organic and Ayurvedic products. The powder typically has a soft texture and is light beige to off-white in color. It is rich in natural fibers, offering gentle exfoliation, cleansing, and soothing properties for the skin. Specifications include a particle size of around 100-200 mesh, pH neutrality, and a moisture content of less than 10%. Khadi powder is ideal for face packs, scrubs, and herbal treatments.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854635965773/7746748/khadi-powder.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq6f-a2ca9dfd77.jpg",
+      "mxuqnqa6-f6ba9224bd.jpg",
+      "",
+      ""
+    ],
+    "order": 83,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "3bee278c86de",
+    "title": "Textile Engraving Chemicals",
+    "slug": "textile-engraving-chemicals",
+    "categoryId": "8a19945ce7ed",
+    "price": "900",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Saku Gums Industries offers a range of textile engraving chemicals designed for high-quality fabric printing and finishing. Key products include: 1. **Saku Print-Enhancer**: Enhances color vibrancy and sharpness in textile prints. Provides excellent color fastness and reduces fading.2. **Saku Softener**: Improves fabric softness and flexibility without affecting print quality. Ideal for use in final textile processing.3. **Saku Fixative**: Ensures durability of textile prints by fixing dyes and pigments, preventing wash-out and bleed. These chemicals are formulated to meet industry standards, ensuring optimal performance in various textile applications.",
+    "specs": [
+      {
+        "label": "Chemical Function",
+        "value": "Softener"
+      },
+      {
+        "label": "Physical Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Anionic"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Application Stage",
+        "value": "Pre-treatment, Dyeing, Printing, Sizing, Finishing"
+      },
+      {
+        "label": "Fiber Compatibility",
+        "value": "Cotton, Denim, Polyester, Viscose"
+      },
+      {
+        "label": "Active Content",
+        "value": "10 - 20 %"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636004662/7746748/textile-engraving-chemicals.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq8i-bb0f51cfc9.png",
+      "mxuqnqcp-0f31dd911a.jpg",
+      "",
+      ""
+    ],
+    "order": 84,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "942412b49e5d",
+    "title": "Water Based Textile Inks",
+    "slug": "water-based-textile-inks",
+    "categoryId": "8a19945ce7ed",
+    "price": "110",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Saku Gums Industries' water-based textile inks offer vibrant colors and excellent print quality. They are designed for direct and transfer printing on various fabrics. These inks are low in VOCs, providing an eco-friendly option. Key features include quick drying times, high durability, and resistance to washing and fading. They are formulated to be user-friendly with easy cleanup and low odor. Ideal for both manual and automatic printing processes, these inks deliver consistent performance and bright, long-lasting prints.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid - Powder"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636011362/7746748/water-based-textile-inks.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq73-90d08b28a9.jpg",
+      "mxuqnqb8-f49c63e2b5.jpg",
+      "mxuqnqfx-a14c7814d4.jpg",
+      ""
+    ],
+    "order": 85,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "24782aeb267f",
+    "title": "Printing Agents Chemicals",
+    "slug": "printing-agents-chemicals",
+    "categoryId": "8a19945ce7ed",
+    "price": "200",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Saku Gums Industries offers a range of printing agents and chemicals designed to enhance print quality and efficiency. Their products include: 1. **Printing Inks**: High-performance inks with excellent adhesion, color vibrancy, and durability.2. **Additives**: Enhancers for ink performance, such as flow agents and stabilizers.3. **Cleaning Solutions**: Efficient cleaners for press maintenance and ink removal. Technical details typically involve specific viscosities, drying times, and compatibility with various substrates. For precise specifications, consult Saku Gums Industries' product datasheets or contact their technical support.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Powder- Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Material",
+        "value": "Chemicals"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854636050888/7746748/printing-agents.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq8k-4667ac1bdb.png",
+      "mxuqnqc7-c7a2ba4071.jpg",
+      "",
+      ""
+    ],
+    "order": 86,
+    "createdAt": "2026-12-19T18:16:30.896Z"
+  },
+  {
+    "id": "2f04158c0a9e",
+    "title": "Textile Stretchable Khadi",
+    "slug": "textile-stretchable-khadi",
+    "categoryId": "8a19945ce7ed",
+    "price": "200",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "",
+    "description": "Saku Gums Industries' water-based textile inks offer vibrant colors and excellent print quality. They are designed for direct and transfer printing on various fabrics. These inks are low in VOCs, providing an eco-friendly option. Key features include quick drying times, high durability, and resistance to washing and fading. They are formulated to be user-friendly with easy cleanup and low odor. Ideal for both manual and automatic printing processes, these inks deliver consistent performance and bright, long-lasting prints.",
+    "specs": [
+      {
+        "label": "Khadi Type",
+        "value": "White Khadi Paste"
+      },
+      {
+        "label": "Material",
+        "value": "Cotton"
+      },
+      {
+        "label": "Base Polymer",
+        "value": "PU Base"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Cotton Polyester, Denim, Polyester, Hosiery, Cotton"
+      },
+      {
+        "label": "Pattern Type",
+        "value": "Textile T-shirt Printing khadi"
+      },
+      {
+        "label": "Colour",
+        "value": "White"
+      },
+      {
+        "label": "Finish Type",
+        "value": "Semi Gloss"
+      },
+      {
+        "label": "Printing Method",
+        "value": "Rotary Screen, Table Printing, Flat Screen"
+      },
+      {
+        "label": "Curing Method",
+        "value": "Flash Cure, Heat Cure"
+      },
+      {
+        "label": "Print Technique",
+        "value": "Screen Printing"
+      },
+      {
+        "label": "Service Location City",
+        "value": "Ahmedabad"
+      },
+      {
+        "label": "Hsn Code",
+        "value": "38099190"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854182168948/7746748/textile-stretchable-khadi.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnq8z-c9eaef9493.jpg",
+      "mxuqnqc5-6b647b7464.png",
+      "mxuqnqhn-4fde1e3882.png",
+      "mxuqnqm6-b361eaf1c8.png"
+    ],
+    "order": 87,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "fac34069468b",
+    "title": "Silver paste BRP",
+    "slug": "silver-paste-brp",
+    "categoryId": "8a19945ce7ed",
+    "price": "400",
+    "unit": "Kg",
+    "usage": "For Commercial Use",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Silver Paste BRP High Sparkle by Saku Gums Industries is a ready-to-use, stretchable silver ink ideal for textile printing. This high-opacity ink delivers a brilliant metallic finish with exceptional sparkle, perfect for creating eye-catching designs on fabrics. It offers excellent adhesion, elasticity, and durability, making it suitable for use on stretchable materials. The ink is easy to apply and ensures consistent, high-quality results with a luxurious metallic effect.",
+    "specs": [
+      {
+        "label": "Silver Content",
+        "value": "70 %"
+      },
+      {
+        "label": "Purity",
+        "value": "99.99%"
+      },
+      {
+        "label": "Binder Type",
+        "value": "Silicone"
+      },
+      {
+        "label": "Curing Method",
+        "value": "Heat Cure"
+      },
+      {
+        "label": "Viscosity Grade",
+        "value": "High"
+      },
+      {
+        "label": "Pack Size",
+        "value": "50 KG"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755073097/7746748/silver-paste-brp.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqbn-48f33641b1.jpg",
+      "mxuqnqds-4e63ff716b.jpg",
+      "mxuqnqg6-484f32a3e7.jpg",
+      "mxuqnqkg-2c14aaa19a.png"
+    ],
+    "order": 88,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "4cee5d5b65b9",
+    "title": "Gold Paste BRP",
+    "slug": "gold-paste-brp",
+    "categoryId": "8a19945ce7ed",
+    "price": "550",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Gold Paste BRP by Saku Gums Industries is a high-sparkle, ready-to-use, stretchable gold ink designed for textile printing. It offers brilliant metallic shine with excellent adhesion and flexibility, making it ideal for use on stretchable fabrics like spandex and lycra. This ink ensures long-lasting durability and vibrant, shimmering effects, even on demanding materials. It is easy to apply and suitable for screen printing, providing consistent, high-quality results.",
+    "specs": [
+      {
+        "label": "Paste Type",
+        "value": "Pigment Paste"
+      },
+      {
+        "label": "Color",
+        "value": "GOLD"
+      },
+      {
+        "label": "Suitable Fabric",
+        "value": "Denim, Cotton Polyester, Cotton, Polyester, Viscose"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Finish Type",
+        "value": "Gloss Finish"
+      },
+      {
+        "label": "Printing Method",
+        "value": "Table Printing, Flat Screen, Rotary Screen"
+      },
+      {
+        "label": "Curing Method",
+        "value": "Heat Cure"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755106112/7746748/gold-paste-brp.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqdh-be2c65ff4f.png",
+      "mxuqnqhq-546ef654eb.png",
+      "mxuqnqn0-e96637436a.jpg",
+      ""
+    ],
+    "order": 89,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "34a1f7faa675",
+    "title": "Guar Gum Thickener",
+    "slug": "guar-gum-thickener",
+    "categoryId": "8a19945ce7ed",
+    "price": "125",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25 Kg",
+    "description": "Guar gum thickener, derived from guar beans, is a natural polysaccharide used extensively in industries like textiles, food, and cosmetics. It is a highly effective thickening, stabilizing, and emulsifying agent. In textile applications, it improves print paste viscosity, ensuring sharp, consistent patterns. Key specifications include a high viscosity range (3,500-7,000 cps), excellent water solubility, and pH stability (pH 5-7). It is biodegradable, non-toxic, and compatible with various dyes and chemicals. Guar gum is temperature-sensitive, with optimal performance between 20&deg;C and 40&deg;C. Its use enhances the efficiency and quality of the textile printing process.",
+    "specs": [
+      {
+        "label": "Grade",
+        "value": "Industry Grade"
+      },
+      {
+        "label": "Form",
+        "value": "Powder"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "HDPE Bag"
+      },
+      {
+        "label": "Color",
+        "value": "Brown"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqfl-96e43c9347.png",
+      "mxuqnqhv-3420a99bbc.jpg",
+      "",
+      ""
+    ],
+    "order": 90,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "8cf8bcd2b8ca",
+    "title": "Textile Printing Paste",
+    "slug": "textile-printing-paste",
+    "categoryId": "8a19945ce7ed",
+    "price": "170",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Textile printing paste is a viscous mixture used in fabric printing to transfer dyes or pigments onto textiles. It typically consists of a thickener (like guar gum or alginate), colorant (dye or pigment), and auxiliaries (such as binders, wetting agents, and defoamers). The paste's viscosity is crucial for ensuring sharp, well-defined prints and preventing bleeding. Specifications include consistency, drying time, color fastness, and compatibility with fabric types. The formulation is tailored to the printing method (screen, rotary, or digital) and fabric (cotton, polyester, silk), ensuring vibrant colors, durability, and a soft hand feel in the final product.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqfs-5350133ef1.jpg",
+      "mxuqnqjp-cd25c76804.jpg",
+      "mxuqnqnf-46a98d2e1b.jpg",
+      ""
+    ],
+    "order": 91,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "d1f5dfe8e2ed",
+    "title": "Fixer Ccl Textile Chemical",
+    "slug": "fixer-ccl-textile-chemical",
+    "categoryId": "8a19945ce7ed",
+    "price": "165",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Fixer CCL is a textile chemical used to enhance dye fixation on fabrics, ensuring colorfastness and durability. It is particularly effective for reactive, direct, and sulfur dyes, reducing dye washing off during laundering. Fixer CCL works by forming a strong bond between the dye and the fabric, improving resistance to washing, rubbing, and light exposure. It is typically applied during the dyeing or post-dyeing process. The chemical is compatible with various fibers and can be used in both exhaust and padding methods. Its use results in vibrant, long-lasting colors while maintaining the fabric's texture and quality.",
+    "specs": [
+      {
+        "label": "Fixer Type",
+        "value": "Reactive Fixer"
+      },
+      {
+        "label": "Suitable Dye Type",
+        "value": "Pigment Dye, Reactive Dye"
+      },
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Ionic Nature",
+        "value": "Cationic"
+      },
+      {
+        "label": "Application Method",
+        "value": "Cold Pad Batch, Padding Method"
+      },
+      {
+        "label": "Usage Dose",
+        "value": "1–2 gpl"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Application Substrate",
+        "value": "Viscose, Cotton, Cotton Polyester"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqh2-577d4fcdf0.jpg",
+      "mxuqnqlt-b1cab315ed.jpg",
+      "",
+      ""
+    ],
+    "order": 92,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "9075e394f5b5",
+    "title": "Carboxymethyl Tamarind Kernel Powder CMT",
+    "slug": "carboxymethyl-tamarind-kernel-powder-cmt",
+    "categoryId": "8a19945ce7ed",
+    "price": "70",
+    "unit": "Kilogram",
+    "usage": "",
+    "packagingSize": "25 kg",
+    "description": "In order to keep pace with never ending demands of the customers, our company is instrumental in offering Carboxy Methyl Tamarind.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Bag"
+      },
+      {
+        "label": "Is It Dried",
+        "value": "Dried"
+      },
+      {
+        "label": "Moisture",
+        "value": "10 % Max"
+      },
+      {
+        "label": "Solution",
+        "value": "36000 to 42000 CPS"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqkd-4b17e67225.png",
+      "mxuqnqmw-3bfda76506.jpg",
+      "",
+      ""
+    ],
+    "order": 93,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "cba598d436ba",
+    "title": "Fluorescent Pigment Paste",
+    "slug": "fluorescent-pigment-paste",
+    "categoryId": "8a19945ce7ed",
+    "price": "350",
+    "unit": "Kg",
+    "usage": "Industrial Usage",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries' Fluorescent Pigments are water-based, glow-in-the-dark pigments ideal for creating vibrant, luminous effects on textiles, paper, and other surfaces. These pigments absorb light and emit a bright glow in darkness, perfect for safety gear, fashion, and decorative items. Easy to mix with water-based binders, they offer excellent adhesion, durability, and wash resistance. Suitable for screen printing and other applications, they provide long-lasting, eye-catching effects.",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "Multi Colour"
+      },
+      {
+        "label": "Form",
+        "value": "Paste"
+      },
+      {
+        "label": "Usage Application",
+        "value": "Textiles, Printing Inks"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Heat Stability",
+        "value": "Up to 180 C"
+      },
+      {
+        "label": "Solubility Type",
+        "value": "Solvent Soluble"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqpl-43524be46e.png",
+      "mxuqnqti-5c1bf42979.jpg",
+      "",
+      ""
+    ],
+    "order": 94,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "b47c3c69d9a4",
+    "title": "White Ink khadi Paste AMI",
+    "slug": "white-ink-khadi-paste-ami",
+    "categoryId": "8a19945ce7ed",
+    "price": "210",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "White Ink Khadi Paste AMI by Saku Gums Industries is a stretchable, non-tacky ink specially formulated for printing on hosiery fabrics. It offers excellent elasticity, ensuring the print moves with the fabric without cracking or peeling. This ink provides a smooth, matte finish with strong opacity, perfect for vibrant white designs on dark or colored fabrics. Ideal for screen printing, it delivers durable, long-lasting results on stretchable garments.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854755019973/7746748/white-ink-khadi-paste-ami.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqrh-581aff66ee.jpg",
+      "mxuqnqvn-ba9218d8c5.jpg",
+      "mxuqnqzs-684693778d.png",
+      ""
+    ],
+    "order": 95,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "a74dd4c93c9e",
+    "title": "Procian Printing Thickener Procean Thiknar",
+    "slug": "procian-printing-thickener-procean-thiknar",
+    "categoryId": "8a19945ce7ed",
+    "price": "245",
+    "unit": "Kg",
+    "usage": "Textile Industry",
+    "packagingSize": "50kg",
+    "description": "Saku Gums offers premium-grade Procian Printing Thickener , marketed under the name Procean Thiknar , specially formulated for reactive dye (procian) printing on cotton and cellulosic fabrics. Developed using advanced polymer chemistry, Procean Thiknar provides excellent viscosity control, sharp print definition, and smooth flow properties essential for high-quality reactive dye printing. Procean Thiknar ensures superior penetration, color development, and leveling, making it highly suitable for screen, rotary, and flat-bed printing processes. Its outstanding rheological stability allows consistent performance throughout the print run, while its excellent wash-off properties help achieve vibrant and uniform prints. This eco-friendly thickener is free from harmful substances and complies with international textile safety standards, making it a preferred choice for sustainable and high-performance textile printing. Key Features: Excellent viscosity and paste stability Superior color yield and print sharpness High reactivity and compatibility with reactive dyes Smooth flow and easy wash-off APEO-free, non-toxic, and environmentally safe Applications: Ideal for reactive (procian) dye printing on cotton, viscose, and other cellulosic fabrics in garments, home textiles, and fashion fabrics.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "50 kg"
+      },
+      {
+        "label": "Color",
+        "value": "multicolor"
+      },
+      {
+        "label": "Brand",
+        "value": "saku"
+      },
+      {
+        "label": "Purity",
+        "value": "95%"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqn2-2032ffac28.png",
+      "",
+      "",
+      ""
+    ],
+    "order": 96,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "645c13a7f079",
+    "title": "Cationic Softener Chemical",
+    "slug": "cationic-softener-chemical",
+    "categoryId": "72df5faa3cc2",
+    "price": "50",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "The cationic softener from Saku Gums Industries is a textile finishing agent designed to enhance fabric softness and feel. It is typically a quaternary ammonium compound with excellent lubricity and anti-static properties. Suitable for various fibers, including cotton, polyester, and blends, it offers improved sewability and hand feel. The product is highly concentrated, easily dispersible in water, and stable under a wide range of pH levels.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Solubility",
+        "value": "Yes"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645653962/7746748/cationic-softener-chemical.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqo0-7aa41dc8a2.png",
+      "mxuqnqq3-8b37e95480.jpg",
+      "",
+      ""
+    ],
+    "order": 97,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "cd36519b8beb",
+    "title": "Cationic Softener Flakes",
+    "slug": "cationic-softener-flakes",
+    "categoryId": "72df5faa3cc2",
+    "price": "200",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries' Softener Flake products are designed for textile applications. These flakes are non-ionic, providing excellent softening properties without affecting fabric shade. They offer a silky finish, improved fabric drape, and reduced friction. Suitable for various fibers, the flakes dissolve easily in water at 50-60&deg;C, forming a stable emulsion. They are biodegradable, environmentally friendly, and enhance the hand feel of the treated textiles.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Flakes"
+      },
+      {
+        "label": "Active content",
+        "value": "90 %"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Colour",
+        "value": "Yellowish"
+      },
+      {
+        "label": "Suitable fibre",
+        "value": "Polyester, Cotton"
+      },
+      {
+        "label": "Ionic nature",
+        "value": "Cationic"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645716133/7746748/softener-flake.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqrf-fbba93f010.png",
+      "mxuqnqvp-2832f58da7.jpg",
+      "",
+      ""
+    ],
+    "order": 98,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "21ccc3e896f3",
+    "title": "Nonionic Softener Flakes",
+    "slug": "nonionic-softener-flakes",
+    "categoryId": "72df5faa3cc2",
+    "price": "200",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Nonionic softeners by Saku Gums Industries are versatile textile auxiliaries, enhancing fabric softness without yellowing. These softeners are typically polyethylene emulsions, compatible with other chemicals and suitable for various fibers. They exhibit excellent lubricity, antistatic properties, and minimal impact on shade or colorfastness. Ideal for finishing cotton, wool, synthetics, and their blends, they provide a smooth, silky hand feel and improved sewability. Usage rates vary based on the desired effect.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645867091/7746748/nonionic-softener.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqqw-1198a952e3.jpg",
+      "mxuqnqvw-48818f9767.png",
+      "mxuqnr0j-da814345c2.jpg",
+      ""
+    ],
+    "order": 99,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "51a42eb7df76",
+    "title": "Hydrophilic Silicone Softener",
+    "slug": "hydrophilic-silicone-softener",
+    "categoryId": "72df5faa3cc2",
+    "price": "165",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries offers hydrophilic softeners, such as their Emulsified Reactive Softener, designed for textile applications. These softeners improve fabric softness and enhance water absorbency while maintaining the material's durability. Typically packaged in 50 kg drums, they are suitable for industrial-scale textile finishing. The softeners are particularly effective in applications requiring a balance of softness and hydrophilicity, making them ideal for a variety of fabric types, including cotton and synthetic blends【6&dagger;source】.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646256233/7746748/hydrophilic-softener.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqs8-6732fff48e.png",
+      "mxuqnqx6-6d683ad67a.jpg",
+      "",
+      ""
+    ],
+    "order": 100,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "6fe7e319ac49",
+    "title": "Amino Silicone Softeners",
+    "slug": "amino-silicone-softeners",
+    "categoryId": "72df5faa3cc2",
+    "price": "120",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Amino Silicone Softeners by Saku Gums Industries are used to enhance fabric softness, smoothness, and elasticity. These softeners are typically 20-30% active amino silicone emulsions with a pH of 4.5-6.0. They provide excellent lubricity, improve tear strength, and impart a silky feel to textiles. They are stable in a wide pH range and can be applied through padding, exhaust, or spray methods on various textiles, including cotton, polyester, and blends.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Emulsion"
+      },
+      {
+        "label": "Active content",
+        "value": "40 %"
+      },
+      {
+        "label": "Amine value",
+        "value": "High amine"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Handle effect",
+        "value": "Very soft, Bouncy"
+      },
+      {
+        "label": "Suitable fibre",
+        "value": "Polyester, Viscose, Cotton, Denim"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqtk-0f91d75680.png",
+      "mxuqnqy0-e37e2a56c1.jpg",
+      "",
+      ""
+    ],
+    "order": 101,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "ea664206f15c",
+    "title": "Cationic Softener Flakes",
+    "slug": "cationic-softener-flakes-2",
+    "categoryId": "72df5faa3cc2",
+    "price": "200",
+    "unit": "Kg",
+    "usage": "",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Cationic Softener Flakes by Saku Gums Industries are specialty chemicals designed for textile applications, particularly for imparting softness to fabrics. These flakes are based on quaternary ammonium compounds, providing excellent softening and antistatic properties. They are suitable for use on cotton, polyester, and their blends. Specifications: Appearance: White to light yellow flakes Ionic Nature: Cationic pH (1% Solution): 4.0 - 5.0 Melting Point: 45-55&deg;C Solubility: Dispersible in water at 50-60&deg;C",
+    "specs": [
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645454030/7746748/cationic-softener-flakes.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqrz-a9769039cf.jpg",
+      "mxuqnquo-ab8eb834b6.jpg",
+      "mxuqnqwy-8715b5eca9.jpg",
+      ""
+    ],
+    "order": 102,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "0f4da4729c48",
+    "title": "Silicone Textile Softeners",
+    "slug": "silicone-textile-softeners",
+    "categoryId": "72df5faa3cc2",
+    "price": "70",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220 KGS",
+    "description": "Saku Gums Industries offers silicone textile softeners designed to enhance fabric softness, elasticity, and smoothness. Their products feature high thermal stability, excellent lubrication, and water-repellency properties. They are typically non-yellowing, durable against washing, and suitable for various textile applications, including cotton, polyester, and blends. These softeners improve the hand feel and drapability of fabrics while being compatible with other textile finishing agents. Ideal for both garment and home textile industries.",
+    "specs": [
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645513973/7746748/silicone-textile-softeners.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnqvj-f3e951f128.png",
+      "mxuqnqzt-dc709c0f93.jpg",
+      "mxuqnr3k-958085304f.jpg",
+      ""
+    ],
+    "order": 103,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "d7ff5ae6ce8f",
+    "title": "Amino Silicone Fluids",
+    "slug": "amino-silicone-fluids",
+    "categoryId": "72df5faa3cc2",
+    "price": "120",
+    "unit": "Kg",
+    "usage": "Textiles",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Saku Gums Industries produces amino silicone fluids that are commonly used as textile softeners and emulsifiers. These products enhance fabric softness, smoothness, and durability, providing a non-yellowing finish. They are typically available as microemulsions, which are stable and easy to apply. The amino silicone fluids by Saku Gums are effective in various industrial applications, offering good affinity to fabrics and improving the overall quality of textile products.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Fluid"
+      },
+      {
+        "label": "Active content",
+        "value": "70 %"
+      },
+      {
+        "label": "Amine value",
+        "value": "High amine"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Hydrophilicity",
+        "value": "Hydrophilic"
+      },
+      {
+        "label": "End use",
+        "value": "Emulsion making"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gum Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854645824133/7746748/amino-silicone-fluids.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnr0l-67b8513625.png",
+      "mxuqnr4y-97dfa0aaf7.jpg",
+      "mxuqnr6t-5f99afbc08.jpg",
+      ""
+    ],
+    "order": 104,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "e4ffa7c2ceb8",
+    "title": "Amino Silicone Emulsion",
+    "slug": "amino-silicone-emulsion",
+    "categoryId": "72df5faa3cc2",
+    "price": "160",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Amino Silicone Emulsions by companies like Saku Gums Industries are used in textiles, providing softness, smoothness, and durability to fabrics. These emulsions are typically water-based and can be easily diluted. They often include non-ionic surfactants and provide good storage stability with low yellowing tendencies. The specifics like pH, solid content, and viscosity would be provided in the technical data sheet by the manufacturer.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Liquid"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646173612/7746748/amino-silicone-emulsion.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnr0u-aef39ad5fc.png",
+      "mxuqnr2y-fb236130c6.png",
+      "mxuqnr4v-f3f252bedd.jpg",
+      "mxuqnr8k-bddeef3e6f.jpg"
+    ],
+    "order": 105,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  },
+  {
+    "id": "e4262d443abe",
+    "title": "Hydrophilic Amino Silicone Fluids",
+    "slug": "hydrophilic-amino-silicone-fluids",
+    "categoryId": "72df5faa3cc2",
+    "price": "165",
+    "unit": "Kg",
+    "usage": "Industrial",
+    "packagingSize": "25-50-60-120-220",
+    "description": "Hydrophilic Amino Silicone Fluids by Saku Gums Industries offer excellent water compatibility and surface smoothness. Specifications typically include a viscosity range from 10 to 1,000 cSt, with active content around 50-100%. They are used for enhancing the feel and moisture resistance in various formulations, including personal care and industrial products. Technical details focus on their compatibility with both water and oils, providing effective conditioning and lubrication.",
+    "specs": [
+      {
+        "label": "Form",
+        "value": "Fluid"
+      },
+      {
+        "label": "Active content",
+        "value": "70 %"
+      },
+      {
+        "label": "Amine value",
+        "value": "High amine"
+      },
+      {
+        "label": "Packaging Type",
+        "value": "Drums"
+      },
+      {
+        "label": "Hydrophilicity",
+        "value": "Hydrophilic"
+      },
+      {
+        "label": "Ionic nature",
+        "value": "Cationic"
+      },
+      {
+        "label": "End use",
+        "value": "Emulsion making"
+      },
+      {
+        "label": "Brand",
+        "value": "Saku Gums Industries"
+      },
+      {
+        "label": "Grade standard",
+        "value": "Technical Grade"
+      },
+      {
+        "label": "Country of Origin",
+        "value": "Made in India"
+      }
+    ],
+    "pdfUrl": "https://pdf.indiamart.com/impdf/2854646371233/7746748/hydrophilic-amino-silicone-fluids.pdf",
+    "pdfFile": "",
+    "images": [
+      "mxuqnr0g-f51bfe0ec2.png",
+      "mxuqnr5j-a8027be7fc.png",
+      "mxuqnr8q-77ac6315b2.jpg",
+      ""
+    ],
+    "order": 106,
+    "createdAt": "2026-12-19T18:16:30.897Z"
+  }
+]

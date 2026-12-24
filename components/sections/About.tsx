@@ -120,10 +120,10 @@ export default function About({ v }: { v: HomeState }) {
           {/* mission / vision tabs */}
           <div style={{ borderRadius: "24px", border: "1px solid #E3EBF5", background: "#ffffff", padding: "8px", boxShadow: "0 18px 40px rgba(11,60,130,.06)" }}>
             <div role="tablist" aria-label="Mission and vision" style={{ display: "flex", gap: "6px", padding: "4px", borderRadius: "18px", background: "#F2F7FF" }}>
-              <button type="button" role="tab" aria-selected={v.aboutMission} onClick={v.showMission} style={{ flex: "1", height: "46px", border: "none", borderRadius: "14px", cursor: "pointer", font: "700 15px var(--font-jakarta), system-ui, sans-serif", background: v.tabMBg, color: v.tabMFg, boxShadow: v.tabMSh, transition: "all .25s" }}>
+              <button type="button" role="tab" aria-selected={v.aboutMission} onClick={v.showMission} style={{ flex: "1", height: "46px", border: "none", borderRadius: "14px", cursor: "pointer", font: "700 15px var(--font-sans), system-ui, sans-serif", background: v.tabMBg, color: v.tabMFg, boxShadow: v.tabMSh, transition: "all .25s" }}>
                 Our Mission
               </button>
-              <button type="button" role="tab" aria-selected={v.aboutVision} onClick={v.showVision} style={{ flex: "1", height: "46px", border: "none", borderRadius: "14px", cursor: "pointer", font: "700 15px var(--font-jakarta), system-ui, sans-serif", background: v.tabVBg, color: v.tabVFg, boxShadow: v.tabVSh, transition: "all .25s" }}>
+              <button type="button" role="tab" aria-selected={v.aboutVision} onClick={v.showVision} style={{ flex: "1", height: "46px", border: "none", borderRadius: "14px", cursor: "pointer", font: "700 15px var(--font-sans), system-ui, sans-serif", background: v.tabVBg, color: v.tabVFg, boxShadow: v.tabVSh, transition: "all .25s" }}>
                 Our Vision
               </button>
             </div>

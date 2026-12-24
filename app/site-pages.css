@@ -1,4 +1,4 @@
-.sp { min-height: 100vh; background: #f5f9ff; color: #0b1b33; font-family: var(--font-jakarta), system-ui, sans-serif; }
+.sp { min-height: 100vh; background: #f5f9ff; color: #0b1b33; font-family: var(--font-sans), system-ui, sans-serif; }
 .sp-bar { display: flex; justify-content: space-between; align-items: center; padding: 14px clamp(16px, 4vw, 48px); background: #fff; border-bottom: 1px solid #e3ebf5; position: sticky; top: 0; z-index: 10; }
 .sp-logo img { height: 46px; width: auto; display: block; }
 .sp-cta { display: inline-block; background: #1f5fd6; color: #fff; font-weight: 700; padding: 11px 20px; border-radius: 10px; text-decoration: none; transition: background .2s, transform .2s; }

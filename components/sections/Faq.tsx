@@ -40,7 +40,7 @@ export default function Faq({ v }: { v: HomeState }) {
           {v.faqs.map((f: any, i: number) => (
             <Fragment key={i}>
               <div style={{ background: f.cardBg, borderRadius: "20px", border: `1px solid ${f.border}`, overflow: "hidden", transition: "all .3s" }}>
-                <button type="button" onClick={f.toggle} aria-expanded={f.open} style={{ width: "100%", minHeight: "68px", padding: "18px 22px", background: "transparent", border: "none", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "16px", textAlign: "left", cursor: "pointer", font: "700 16.5px var(--font-jakarta), system-ui, sans-serif", color: "#0B1B33" }}>
+                <button type="button" onClick={f.toggle} aria-expanded={f.open} style={{ width: "100%", minHeight: "68px", padding: "18px 22px", background: "transparent", border: "none", display: "flex", justifyContent: "space-between", alignItems: "center", gap: "16px", textAlign: "left", cursor: "pointer", font: "700 16.5px var(--font-sans), system-ui, sans-serif", color: "#0B1B33" }}>
                   <span>
                     {f.q}
                   </span>

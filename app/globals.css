@@ -222,3 +222,22 @@ html{scroll-behavior:smooth}
   .hero-wash{background:linear-gradient(180deg,color-mix(in srgb,var(--t2) 97%,transparent) 0%,color-mix(in srgb,var(--t2) 88%,transparent) 42%,color-mix(in srgb,var(--t2) 22%,transparent) 72%,color-mix(in srgb,var(--t2) 0%,transparent) 100%)}
   .hero-tint{opacity:.1}
 }
+
+/* ---------- quote popup ---------- */
+.qm { position: fixed; inset: 0; z-index: 100; background: rgba(8, 18, 40, .6); backdrop-filter: blur(4px); display: grid; place-items: center; padding: 16px; overflow-y: auto; animation: qmfade .2s ease; }
+.qm-box { position: relative; width: min(460px, 100%); max-height: 94vh; overflow-y: auto; background: #fff; border-radius: 18px; padding: 28px; box-shadow: 0 30px 70px rgba(5, 20, 60, .35); color: #0b1b33; animation: qmup .28s cubic-bezier(.2, .8, .2, 1); }
+.qm-box h2 { margin: 0 0 4px; font-size: 24px; }
+.qm-box form { display: grid; gap: 12px; }
+.qm-box label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3a4a66; }
+.qm-box input, .qm-box textarea { font: inherit; font-weight: 500; width: 100%; box-sizing: border-box; padding: 11px 12px; border: 1px solid #cfd9ea; border-radius: 10px; background: #fff; color: #0b1b33; }
+.qm-box input:focus, .qm-box textarea:focus { outline: 2px solid #0b6fd8; border-color: transparent; }
+.qm-box .qm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.qm-prod { margin: 0; color: #0b6fd8; font-weight: 700; }
+.qm-x { position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: #eef5ff; cursor: pointer; font-size: 15px; }
+.qm-btn { font: inherit; font-weight: 700; background: #0b6fd8; color: #fff; border: 0; border-radius: 10px; padding: 13px 20px; cursor: pointer; }
+.qm-btn:disabled { opacity: .6; }
+.qm-err { background: #fdecec; color: #b42323; padding: 9px 12px; border-radius: 9px; font-size: 14px; }
+.qm-done { text-align: center; display: grid; gap: 10px; justify-items: center; }
+.qm-tick { width: 58px; height: 58px; border-radius: 50%; background: #e3f7ee; color: #11744a; display: grid; place-items: center; font-size: 28px; }
+@keyframes qmfade { from { opacity: 0 } }
+@keyframes qmup { from { opacity: 0; transform: translateY(24px) scale(.97) } }

@@ -1,9 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
-import { Fragment } from 'react';
-import type { HomeState } from '../useHomeState';
+import type { CatalogCat } from '@/lib/catalog';
 
 // ========== 3. PRODUCT CATEGORIES ==========
-export default function Categories({ v }: { v: HomeState }) {
+export default function Categories({ catalog }: { catalog: CatalogCat[] }) {
   return (
     <section id="categories" style={{ padding: "96px 0", background: "#F5F9FF" }}>
       <div className="wrap">
@@ -23,24 +22,23 @@ export default function Categories({ v }: { v: HomeState }) {
           </p>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(270px, 1fr))", gap: "20px" }}>
-          {v.cats.map((c: any, i: number) => (
-            <Fragment key={i}>
-              <a href="#quote" className="card lift zoom" style={{ position: "relative", display: "block", height: "340px", overflow: "hidden", color: "#0B1B33", border: "none" }}>
-                <img src={c.img} alt="" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} />
-                <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(255,255,255,0) 35%, rgba(255,255,255,.55) 70%, rgba(255,255,255,.8) 100%)" }} />
-                <span style={{ position: "absolute", top: "16px", left: "16px", padding: "6px 12px", borderRadius: "999px", background: "rgba(255,255,255,.85)", fontSize: "12px", fontWeight: "800" }}>
-                  {c.no}
-                </span>
-                <div style={{ position: "absolute", left: "22px", right: "22px", bottom: "22px", display: "flex", flexDirection: "column", gap: "8px" }}>
-                  <h3 style={{ margin: "0", fontWeight: "800", fontSize: "21px", lineHeight: "1.25", color: "#0B1B33" }}>
-                    {c.name}
-                  </h3>
-                  <p style={{ margin: "0", fontSize: "14px", lineHeight: "1.55", color: "#26354F", fontWeight: "500" }}>
-                    {c.items}
-                  </p>
-                </div>
-              </a>
-            </Fragment>
+          {catalog.map((c, i) => (
+            <a key={c.slug} href={'/category/' + c.slug} className="card lift zoom" style={{ position: "relative", display: "block", height: "340px", overflow: "hidden", color: "#0B1B33", border: "none" }}>
+              {c.image && <img src={c.image} alt="" loading="lazy" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover" }} />}
+              <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.82) 66%, rgba(255,255,255,.95) 100%)" }} />
+              <span style={{ position: "absolute", top: "16px", left: "16px", padding: "6px 12px", borderRadius: "999px", background: "rgba(255,255,255,.9)", fontSize: "12px", fontWeight: "800" }}>
+                {String(i + 1).padStart(2, '0')}
+              </span>
+              <div style={{ position: "absolute", left: "22px", right: "22px", bottom: "22px", display: "flex", flexDirection: "column", gap: "8px" }}>
+                <h3 style={{ margin: "0", fontWeight: "800", fontSize: "20px", lineHeight: "1.25", color: "#0B1B33" }}>
+                  {c.name}
+                </h3>
+                <p style={{ margin: "0", fontSize: "13.5px", lineHeight: "1.5", color: "#26354F", fontWeight: "500", display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
+                  {c.items}
+                </p>
+                <span style={{ fontSize: "13px", fontWeight: "800", color: "#0B6FD8" }}>{c.count} products →</span>
+              </div>
+            </a>
           ))}
         </div>
       </div>

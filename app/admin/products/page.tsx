@@ -147,7 +147,7 @@ export default function ProductsAdmin() {
         <div>
           <h1>Products</h1>
           <span>
-            {prods.length} total · <Link href="/admin">Categories</Link> · <a href="/sitemap.html" target="_blank">View sitemap.html</a>
+            {prods.length} total · <a href="/sitemap.html" target="_blank">View sitemap.html</a>
           </span>
         </div>
         <div className="ad-row">

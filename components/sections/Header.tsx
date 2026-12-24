@@ -1,9 +1,10 @@
 /* eslint-disable @next/next/no-img-element */
 import { Fragment } from 'react';
 import type { HomeState } from '../useHomeState';
+import type { CatalogCat } from '@/lib/catalog';
 
 // ========== HEADER (full-width, black-transparent glass, underline active) ==========
-export default function Header({ v }: { v: HomeState }) {
+export default function Header({ v, catalog }: { v: HomeState; catalog: CatalogCat[] }) {
   return (
     <header className="glass-nav" style={{ position: "sticky", top: "0", zIndex: "30", height: "88px" }}>
       <div style={{ maxWidth: "1480px", margin: "0 auto", padding: "0 40px", height: "100%", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "24px" }}>
@@ -32,16 +33,14 @@ export default function Header({ v }: { v: HomeState }) {
                 <path d="m6 9 6 6 6-6" />
               </svg>
             </a>
-            <div className="dd-menu">
-              {v.cats.map((c: any, i: number) => (
-                <Fragment key={i}>
-                  <a href="#categories">
-                    <img src={c.img} alt="" style={{ width: "34px", height: "34px", borderRadius: "10px", objectFit: "cover", flex: "none" }} />
-                    {c.name}
-                  </a>
-                </Fragment>
+            <div className="dd-menu" style={{ maxHeight: "calc(100vh - 110px)", overflowY: "auto" }}>
+              {catalog.map((c) => (
+                <a key={c.slug} href={'/category/' + c.slug}>
+                  {c.image && <img src={c.image} alt="" style={{ width: "34px", height: "34px", borderRadius: "10px", objectFit: "cover", flex: "none" }} />}
+                  {c.name}
+                </a>
               ))}
-              <a href="#categories" style={{ gridColumn: "1 / -1", marginTop: "6px", background: "#EEF5FF", color: "#0A58C2", fontWeight: "700", justifyContent: "space-between" }}>
+              <a href="/products" style={{ gridColumn: "1 / -1", marginTop: "6px", background: "#EEF5FF", color: "#0A58C2", fontWeight: "700", justifyContent: "space-between" }}>
                 View complete product catalog
                 <span aria-hidden="true">
                   →
@@ -85,6 +84,11 @@ export default function Header({ v }: { v: HomeState }) {
           <a href="#categories" onClick={v.closeMenu} style={{ padding: "15px 4px", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#ffffff", fontWeight: "600" }}>
             Products
           </a>
+          {catalog.map((c) => (
+            <a key={c.slug} href={'/category/' + c.slug} style={{ flex: "none", padding: "11px 4px 11px 18px", borderBottom: "1px solid rgba(255,255,255,.08)", color: "rgba(255,255,255,.8)", fontSize: "14px" }}>
+              {c.name}
+            </a>
+          ))}
           <a href="#applications" onClick={v.closeMenu} style={{ padding: "15px 4px", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#ffffff", fontWeight: "600" }}>
             Applications
           </a>

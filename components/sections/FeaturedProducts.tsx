@@ -20,7 +20,7 @@ export default function FeaturedProducts({ v }: { v: HomeState }) {
               {" "}formulations
             </h2>
           </div>
-          <a className="btn-soft" href="#categories" style={{ height: "50px", padding: "0 22px", borderRadius: "999px", display: "inline-flex", alignItems: "center", gap: "8px", fontSize: "15px" }}>
+          <a className="btn-soft" href="/products" style={{ height: "50px", padding: "0 22px", borderRadius: "999px", display: "inline-flex", alignItems: "center", gap: "8px", fontSize: "15px" }}>
             View all products
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />

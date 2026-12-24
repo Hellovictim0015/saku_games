@@ -52,3 +52,16 @@ select.ad-select { font: inherit; padding: 10px 12px; border: 1px solid #cfd9ea;
 .ad-slotimg { aspect-ratio: 1; border-radius: 10px; background: #eaf0fa; display: grid; place-items: center; overflow: hidden; color: #8a98b2; font-size: 13px; }
 .ad-slotimg img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 640px) { .ad-2 { grid-template-columns: 1fr; } .ad-slots { grid-template-columns: repeat(2, 1fr); } .ad-spec { grid-template-columns: 1fr; } }
+.ad-shell { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; background: #f3f6fb; font-family: var(--font-jakarta), system-ui, sans-serif; }
+.ad-side { background: #0b1b33; color: #fff; padding: 18px 12px; display: flex; flex-direction: column; gap: 22px; position: sticky; top: 0; height: 100vh; box-sizing: border-box; }
+.ad-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; padding: 0 8px; }
+.ad-brand img { height: 36px; width: auto; }
+.ad-side nav { display: grid; gap: 4px; }
+.ad-side nav a { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 10px; color: #c7d3ea; font-weight: 700; font-size: 14px; text-decoration: none; }
+.ad-side nav a:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.ad-side nav a.on { background: #1f5fd6; color: #fff; }
+.ad-sidefoot { margin-top: auto; display: grid; gap: 8px; }
+.ad-sidefoot a, .ad-sidefoot button { font: inherit; font-size: 13px; font-weight: 700; color: #c7d3ea; background: transparent; border: 1px solid rgba(255, 255, 255, .18); border-radius: 9px; padding: 9px; text-align: center; cursor: pointer; text-decoration: none; }
+.ad-main { min-width: 0; }
+.ad-main .ad-wrap { max-width: none; }
+@media (max-width: 760px) { .ad-shell { grid-template-columns: minmax(0, 1fr); align-content: start; } .ad-side { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; } .ad-side nav { display: flex; flex-wrap: wrap; } .ad-sidefoot { margin: 0; display: flex; } }

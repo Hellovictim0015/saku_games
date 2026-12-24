@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import './admin.css';
 
@@ -17,6 +17,7 @@ type Draft = { id: string | null; name: string; description: string; count: stri
 const EMPTY: Draft = { id: null, name: '', description: '', count: '0', imageUrl: '' };
 
 export default function AdminPage() {
+  const router = useRouter();
   const [state, setState] = useState<'loading' | 'login' | 'ready'>('loading');
   const [cats, setCats] = useState<Cat[]>([]);
   const [password, setPassword] = useState('');
@@ -58,12 +59,8 @@ export default function AdminPage() {
     const j = await r.json().catch(() => ({}));
     if (!r.ok) return setError(j.error || 'Login failed');
     setPassword('');
+    router.refresh();
     load();
-  }
-
-  async function logout() {
-    await fetch('/api/admin/logout', { method: 'POST' });
-    setState('login');
   }
 
   function openDraft(d: Draft) {
@@ -135,12 +132,11 @@ export default function AdminPage() {
       <header className="ad-top">
         <div>
           <h1>Categories</h1>
-          <span>{cats.length} total · <Link href="/admin/products">Products</Link></span>
+          <span>{cats.length} total</span>
         </div>
         <div className="ad-row">
           <input className="ad-search" placeholder="Search…" value={q} onChange={(e) => setQ(e.target.value)} />
           <button className="ad-btn" onClick={() => openDraft(EMPTY)}>+ Add category</button>
-          <button className="ad-btn ad-ghost" onClick={logout}>Log out</button>
         </div>
       </header>
 

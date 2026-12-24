@@ -10,9 +10,7 @@ export const metadata: Metadata = { title: 'All Product Categories – Saku Gums
 export default async function ProductsPage() {
   const catalog = await getCatalog();
   return (
-    <SiteShell>
-      <nav className="sp-crumb" aria-label="Breadcrumb"><Link href="/">Home</Link> <span>/</span> Products</nav>
-      <h1 className="sp-h1">Our Products</h1>
+    <SiteShell title="Our Products" subtitle="Complete chemistry for every stage of textile processing." crumbs={[{ label: 'Products' }]}>
       <div className="pc-grid">
         {catalog.map((c) => (
           <Link key={c.slug} href={'/category/' + c.slug} className="pc pc-link">

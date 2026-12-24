@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { groupedProducts } from '@/lib/products';
 import SiteShell from '@/components/site/SiteShell';
+import { groupedProducts } from '@/lib/products';
+import SitemapBrowser from './SitemapBrowser';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,48 +15,44 @@ export const metadata: Metadata = {
 export default async function SitemapPage() {
   const groups = await groupedProducts();
   const total = groups.reduce((n, g) => n + g.products.length, 0);
+  const data = groups.map((g) => ({
+    name: g.category.name,
+    slug: g.category.slug,
+    products: g.products.map((p) => ({
+      title: p.title,
+      slug: p.slug,
+      price: p.price ? '₹ ' + p.price + ' / ' + p.unit : '',
+      image: p.imageUrls[0] || '',
+    })),
+  }));
 
   return (
-    <SiteShell>
-        <nav className="sp-crumb" aria-label="Breadcrumb">
-          <Link href="/">Home</Link> <span>/</span> Sitemap
-        </nav>
-        <h1 className="sp-h1">Sitemap</h1>
-
-        <ul className="sp-links">
-          <li><Link href="/">Home</Link></li>
-          <li><Link href="/#about">Who We Are</Link></li>
-          <li><Link href="/products">Our Products</Link> <small>({total} products)</small></li>
-          <li><a href="/#quote">Contact / Get a Quote</a></li>
-        </ul>
-
-        <div className="sp-chips">
-          {groups.map(({ category }) => (
-            <Link key={category.id} href={'/category/' + category.slug}>{category.name}</Link>
-          ))}
+    <SiteShell
+      title="Sitemap"
+      subtitle="Every page and product of Saku Gums Industries in one place."
+      crumbs={[{ label: 'Sitemap' }]}
+      heroExtra={
+        <div className="sm-stats">
+          <div><b>{total}</b><span>Products</span></div>
+          <div><b>{groups.length}</b><span>Categories</span></div>
+          <div><b>2013</b><span>Since</span></div>
         </div>
-
-        {groups.map(({ category, products }) => (
-          <section className="sp-group" key={category.id} id={category.slug}>
-            <h2><Link href={'/category/' + category.slug}>{category.name}</Link> <small>({products.length})</small></h2>
-            <ul className="sp-grid">
-              {products.map((p) => (
-                <li key={p.id}>
-                  <Link href={'/products/' + p.slug} className="sp-prod">
-                    <span className="sp-thumb">
-                      {p.imageUrls[0] ? <img src={p.imageUrls[0]} alt={p.title} loading="lazy" /> : null}
-                    </span>
-                    <span className="sp-txt">
-                      <strong>{p.title}</strong>
-                      <em>{p.price ? '₹ ' + p.price + ' / ' + p.unit : 'Get latest price'}</em>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
+      }
+    >
+      <div className="sm-quick">
+        {[
+          { href: '/', t: 'Home', d: 'Start here' },
+          { href: '/#about', t: 'Who We Are', d: 'About our company' },
+          { href: '/products', t: 'Our Products', d: 'Browse by category' },
+          { href: '/#quote', t: 'Get a Quote', d: 'Pricing and samples' },
+        ].map((l) => (
+          <Link key={l.t} href={l.href}>
+            <strong>{l.t}</strong>
+            <span>{l.d}</span>
+          </Link>
         ))}
-        {!groups.length && <p>No products yet.</p>}
+      </div>
+      <SitemapBrowser groups={data} />
     </SiteShell>
   );
 }

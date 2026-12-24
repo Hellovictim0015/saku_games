@@ -175,7 +175,7 @@ export default function ProductsAdmin() {
                 <td>{catName[p.categoryId] || '—'}</td>
                 <td>{p.price ? '₹ ' + p.price + ' / ' + p.unit : '—'}</td>
                 <td>{p.imageUrls.length}/4</td>
-                <td>{p.pdfFile || p.pdfUrl ? '✓' : '—'}</td>
+                <td>{p.pdfFile ? '✓' : '—'}</td>
                 <td>
                   <div className="ad-row" style={{ flexWrap: 'nowrap' }}>
                     <button className="ad-btn ad-sm" onClick={() => edit(p)}>Edit</button>
@@ -295,11 +295,7 @@ export default function ProductsAdmin() {
             <fieldset className="ad-fs">
               <legend>Brochure PDF</legend>
               <label>
-                PDF link (optional)
-                <input value={draft.pdfUrl} onChange={(e) => setDraft({ ...draft, pdfUrl: e.target.value })} placeholder="https://…" />
-              </label>
-              <label>
-                …or upload a PDF (max 15 MB){draft.pdfFile && !removePdf && !pdf ? ' — one is already uploaded' : ''}
+                Upload PDF (max 15 MB){draft.pdfFile && !removePdf && !pdf ? ' — one is already uploaded' : ''}
                 <input type="file" accept="application/pdf" onChange={(e) => { setPdf(e.target.files?.[0] || null); setRemovePdf(false); }} />
               </label>
               {draft.pdfFile && !removePdf && !pdf && (

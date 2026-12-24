@@ -36,23 +36,19 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   ].filter(Boolean) as { label: string; value: string }[];
 
   return (
-    <SiteShell>
-        <nav className="sp-crumb" aria-label="Breadcrumb">
-          <Link href="/">Home</Link> <span>/</span> <Link href="/products">Products</Link>
-          {cat && (<> <span>/</span> <Link href={'/category/' + cat.slug}>{cat.name}</Link></>)} <span>/</span> {p.title}
-        </nav>
-
+    <SiteShell title={p.title} subtitle={cat?.name} crumbs={[{ label: 'Products', href: '/products' }, ...(cat ? [{ label: cat.name, href: '/category/' + cat.slug }] : []), { label: p.title }]}>
         <div className="pd">
           <Gallery images={p.imageUrls} alt={p.title} />
           <div className="pd-info">
-            <h1 className="sp-h1" style={{ marginTop: 0 }}>{p.title}</h1>
             <p className="pd-price">
               {p.price ? <>₹ {p.price} <small>/ {p.unit}</small></> : 'Price on request'}
             </p>
             <div className="pd-actions">
               <a href="/#quote" data-quote={p.title} className="sp-cta">Get a Quote</a>
-              {p.pdfLink && (
+              {p.pdfLink ? (
                 <a href={p.pdfLink} target="_blank" rel="noopener noreferrer" className="sp-cta sp-ghost">📄 View PDF</a>
+              ) : (
+                <span className="pd-nopdf" aria-disabled="true">📄 PDF not uploaded by admin</span>
               )}
             </div>
             {rows.length > 0 && (

@@ -47,7 +47,8 @@ export function productView(p: Product) {
   return {
     ...p,
     imageUrls: imgs,
-    pdfLink: p.pdfFile ? '/uploads/' + p.pdfFile : p.pdfUrl,
+    // only brochures uploaded from the admin panel are offered; no external redirects
+    pdfLink: p.pdfFile ? '/uploads/' + p.pdfFile : '',
   };
 }
 

@@ -24,11 +24,7 @@ export default async function CategoryPage({ params }: Props) {
   const list = prods.filter((p) => p.categoryId === cat.id).map(productView);
 
   return (
-    <SiteShell>
-      <nav className="sp-crumb" aria-label="Breadcrumb">
-        <Link href="/">Home</Link> <span>/</span> <Link href="/products">Products</Link> <span>/</span> {cat.name}
-      </nav>
-      <h1 className="sp-h1">{cat.name}</h1>
+    <SiteShell title={cat.name} subtitle={list.length + ' products'} crumbs={[{ label: 'Products', href: '/products' }, { label: cat.name }]}>
       <div className="cat-layout">
         <aside className="cat-side" aria-label="Categories">
           {cats.map((c) => (

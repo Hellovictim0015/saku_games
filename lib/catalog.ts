@@ -1,7 +1,7 @@
 import { readProducts } from './products';
 import { readCategories } from './storage';
 
-export type CatalogCat = { name: string; slug: string; image: string; count: number; items: string };
+export type CatalogCat = { name: string; slug: string; image: string; count: number; items: string; products: { title: string; slug: string }[] };
 
 // bundled artwork used until a category image is uploaded from the admin panel
 const FALLBACK: Record<string, string> = {
@@ -25,6 +25,7 @@ export async function getCatalog(): Promise<CatalogCat[]> {
       slug: c.slug,
       image: c.image ? '/uploads/' + c.image : FALLBACK[c.slug] || (first ? '/uploads/' + first.images[0] : ''),
       count: own.length,
+      products: own.map((p) => ({ title: p.title, slug: p.slug })),
       items: c.description || own.slice(0, 3).map((p) => p.title).join(', '),
     };
   });

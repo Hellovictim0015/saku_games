@@ -1,4 +1,8 @@
+'use client';
+
 /* eslint-disable @next/next/no-img-element */
+import { telHref } from '@/lib/contact';
+import { useSettings } from '../site/SettingsContext';
 import type { CatalogCat } from '@/lib/catalog';
 
 // ========== 13. FOOTER (light) ==========
@@ -11,6 +15,7 @@ const SHARE = [
 
 export default function Footer({ catalog }: { catalog: CatalogCat[] }) {
   const top = catalog.slice(0, 8);
+  const { phone, email } = useSettings();
   return (
     <footer id="contact" style={{ position: "relative", background: "linear-gradient(180deg, #F3F8FF 0%, #EEF4FD 100%)", borderTop: "1px solid #E3EBF5", overflow: "hidden" }}>
       <div className="wrap" style={{ position: "relative", paddingTop: "72px", paddingBottom: "40px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
@@ -77,21 +82,21 @@ export default function Footer({ catalog }: { catalog: CatalogCat[] }) {
                 <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />
               </svg>
             </span>
-            <a className="flink" href="tel:+918047803808" style={{ fontWeight: "700", color: "#0B1B33" }}>
-              +91-80478 03808
+            <a className="flink" href={telHref(phone)} style={{ fontWeight: "700", color: "#0B1B33" }}>
+              {phone}
             </a>
           </div>
-          <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
-            <span style={{ flex: "none", width: "38px", height: "38px", borderRadius: "12px", background: "#ffffff", border: "1px solid #E3EBF5", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B6FD8" strokeWidth="2" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2" />
-                <path d="m22 6-10 7L2 6" />
-              </svg>
-            </span>
-            <a className="flink" href="#contact">
-              [Add company email]
-            </a>
-          </div>
+          {email && (
+            <div style={{ display: "flex", gap: "12px", alignItems: "center", minWidth: 0 }}>
+              <span style={{ flex: "none", width: "38px", height: "38px", borderRadius: "12px", background: "#ffffff", border: "1px solid #E3EBF5", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B6FD8" strokeWidth="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 6-10 7L2 6" />
+                </svg>
+              </span>
+              <a className="flink" href={'mailto:' + email} style={{ overflowWrap: "anywhere" }}>{email}</a>
+            </div>
+          )}
           <div style={{ fontSize: "12.5px", lineHeight: "1.7", color: "#51607A", padding: "12px 14px", borderRadius: "14px", background: "#ffffff", border: "1px solid #E3EBF5" }}>
             GSTIN 24BUCPK4083N1ZD · IEC 0815001444 · Udyam GJ-01-0044320
           </div>
@@ -104,8 +109,14 @@ export default function Footer({ catalog }: { catalog: CatalogCat[] }) {
       </div>
       <div style={{ position: "relative", borderTop: "1px solid #DCE6F2", background: "rgba(255,255,255,.6)" }}>
         <div className="wrap" style={{ paddingTop: "22px", paddingBottom: "22px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "14px", fontSize: "13px", color: "#51607A" }}>
+          <span suppressHydrationWarning>
+            © 2013–{new Date().getFullYear()} Saku Gums Industries. All rights reserved.
+          </span>
           <span>
-            © 2026 Saku Gums Industries. All rights reserved.
+            Developed by{" "}
+            <a className="flink" href="https://newnessmarketing.com/" target="_blank" rel="noopener" style={{ fontSize: "13px", fontWeight: "700", color: "#0B6FD8" }}>
+              Newness Marketing Technology
+            </a>
           </span>
           <div style={{ display: "flex", gap: "24px", flexWrap: "wrap" }}>
             <a className="flink" href="#top" style={{ fontSize: "13px" }}>

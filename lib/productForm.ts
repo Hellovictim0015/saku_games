@@ -1,7 +1,21 @@
 import { IMAGE_SLOTS, type Product, type Spec } from './products';
-import { removeImage, saveImage, savePdf } from './storage';
+import { removeImage, saveImage, savePdf, slugify } from './storage';
 
 const str = (v: FormDataEntryValue | null, max = 5000) => String(v ?? '').trim().slice(0, max);
+
+/** A typed slug must be free; an automatic one gets -2, -3 ... when the title repeats. */
+export function pickSlug(wanted: string, title: string, list: Product[], ownId?: string) {
+  const taken = (s: string) => list.some((p) => p.slug === s && p.id !== ownId);
+  if (wanted.trim()) {
+    const slug = slugify(wanted).slice(0, 120);
+    if (taken(slug)) throw new Error('Another product already uses the slug "' + slug + '".');
+    return slug;
+  }
+  const base = slugify(title).slice(0, 120);
+  let slug = base;
+  for (let n = 2; taken(slug); n++) slug = base + '-' + n;
+  return slug;
+}
 
 /**
  * Applies the admin form to a product. Newly stored files are returned in `created`
@@ -21,6 +35,11 @@ export async function applyProductForm(form: FormData, base: Product) {
     p.usage = str(form.get('usage'), 200);
     p.packagingSize = str(form.get('packagingSize'), 200);
     p.description = str(form.get('description'), 5000);
+    p.tagline = str(form.get('tagline'), 160);
+    p.shortDescription = str(form.get('shortDescription'), 400);
+    p.seoTitle = str(form.get('seoTitle'), 120);
+    p.seoDescription = str(form.get('seoDescription'), 320);
+    p.seoKeywords = str(form.get('seoKeywords'), 300);
     p.pdfUrl = str(form.get('pdfUrl'), 500);
     if (p.pdfUrl && !/^https?:\/\//i.test(p.pdfUrl)) throw new Error('PDF link must start with http:// or https://');
 

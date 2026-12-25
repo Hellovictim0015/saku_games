@@ -94,4 +94,10 @@
 .sm-empty { padding: 28px; color: #5b6b86; }
 @media (max-width: 900px) { .sm { grid-template-columns: minmax(0, 1fr); } .sm-side { position: static; max-height: none; } .sm-side nav { display: flex; overflow-x: auto; } .sm-side nav a { white-space: nowrap; } .sm-card > header { flex-wrap: wrap; } }
 
-.pd-nopdf { display: inline-block; padding: 10px 18px; border-radius: 10px; border: 1px dashed #c4d1e6; background: #f7f9fd; color: #6b7a94; font-weight: 700; font-size: 14px; cursor: not-allowed; }
+
+/* thumbnails in a column left of the main photo */
+.pd-gal { display: flex; gap: 12px; align-items: flex-start; }
+.pd-gal .pd-main { flex: 1; min-width: 0; }
+.pd-gal .pd-thumbs { order: -1; flex-direction: column; flex-wrap: nowrap; margin-top: 0; }
+@media (max-width: 560px) { .pd-gal { flex-direction: column; align-items: stretch; } .pd-gal .pd-main { flex: none; } .pd-gal .pd-thumbs { order: 0; flex-direction: row; flex-wrap: wrap; } }
+.pd-short { margin: 12px 0 16px; font-size: 16px; line-height: 1.7; color: #33415c; font-weight: 500; }

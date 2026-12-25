@@ -42,6 +42,9 @@ export default function Header({ v, catalog, base = '' }: { v: HomeState; catalo
           <a className="navlink" href={base + '#quality'}>
             Quality
           </a>
+          <a className="navlink" href="/blog">
+            Blog
+          </a>
           <a className="navlink" href="#contact">
             Contact Us
           </a>
@@ -82,6 +85,9 @@ export default function Header({ v, catalog, base = '' }: { v: HomeState; catalo
           </a>
           <a href={base + '#quality'} onClick={v.closeMenu} style={{ padding: "15px 4px", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#ffffff", fontWeight: "600" }}>
             Quality
+          </a>
+          <a href="/blog" onClick={v.closeMenu} style={{ padding: "15px 4px", borderBottom: "1px solid rgba(255,255,255,.1)", color: "#ffffff", fontWeight: "600" }}>
+            Blog
           </a>
           <a href="#contact" onClick={v.closeMenu} style={{ padding: "15px 4px", color: "#ffffff", fontWeight: "600" }}>
             Contact Us

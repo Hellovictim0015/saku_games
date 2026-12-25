@@ -1,9 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 import { Fragment } from 'react';
+import { telHref } from '@/lib/contact';
+import { useSettings } from '../site/SettingsContext';
 import type { HomeState } from '../useHomeState';
 
 // ========== 11. FAQ ==========
 export default function Faq({ v }: { v: HomeState }) {
+  const { phone } = useSettings();
   return (
     <section style={{ padding: "96px 0" }}>
       <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "56px" }}>
@@ -30,8 +33,8 @@ export default function Faq({ v }: { v: HomeState }) {
               <div style={{ fontSize: "13px", color: "#51607A", fontWeight: "600" }}>
                 Talk to technical support
               </div>
-              <a href="tel:+918047803808" style={{ fontWeight: "800", fontSize: "18px", color: "#0B1B33" }}>
-                +91-80478 03808
+              <a href={telHref(phone)} style={{ fontWeight: "800", fontSize: "18px", color: "#0B1B33" }}>
+                {phone}
               </a>
             </div>
           </div>

@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import { isAdmin } from '@/lib/auth';
-import { applyProductForm } from '@/lib/productForm';
+import { applyProductForm, pickSlug } from '@/lib/productForm';
 import { readProducts, writeProducts, productView, type Product } from '@/lib/products';
-import { newId, readCategories, removeImage, slugify, withLock } from '@/lib/storage';
+import { newId, readCategories, removeImage, withLock } from '@/lib/storage';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -30,10 +30,7 @@ export async function POST(req: Request) {
       const { product, created } = await applyProductForm(form, blank);
       try {
         if (!cats.some((c) => c.id === product.categoryId)) throw new Error('Please choose a category');
-        let slug = slugify(product.title);
-        const base = slug;
-        for (let n = 2; list.some((p) => p.slug === slug); n++) slug = base + '-' + n;
-        product.slug = slug;
+        product.slug = pickSlug(String(form.get('slug') || ''), product.title, list);
         await writeProducts([...list, product]);
       } catch (e) {
         await Promise.all(created.map(removeImage));

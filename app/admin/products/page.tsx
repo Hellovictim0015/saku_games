@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import SeoFields from '@/components/site/SeoFields';
 import '../admin.css';
 
 type Spec = { label: string; value: string };
@@ -16,6 +17,11 @@ type Prod = {
   usage: string;
   packagingSize: string;
   description: string;
+  tagline?: string;
+  shortDescription?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string;
   specs: Spec[];
   pdfUrl: string;
   pdfFile: string;
@@ -25,9 +31,9 @@ type Prod = {
 };
 
 const SLOTS = 4;
-type Draft = Omit<Prod, 'id' | 'slug' | 'imageUrls' | 'pdfLink'> & { id: string | null };
+type Draft = Omit<Prod, 'id' | 'imageUrls' | 'pdfLink'> & { id: string | null };
 const blank = (categoryId: string): Draft => ({
-  id: null, title: '', categoryId, price: '', unit: 'Kg', usage: '', packagingSize: '', description: '',
+  id: null, title: '', slug: '', categoryId, price: '', unit: 'Kg', usage: '', packagingSize: '', description: '',
   specs: [], pdfUrl: '', pdfFile: '', images: ['', '', '', ''],
 });
 
@@ -80,9 +86,10 @@ export default function ProductsAdmin() {
 
   function edit(p: Prod) {
     open({
-      id: p.id, title: p.title, categoryId: p.categoryId, price: p.price, unit: p.unit, usage: p.usage,
+      id: p.id, title: p.title, slug: p.slug, tagline: p.tagline, shortDescription: p.shortDescription, categoryId: p.categoryId, price: p.price, unit: p.unit, usage: p.usage,
       packagingSize: p.packagingSize, description: p.description, specs: p.specs.map((s) => ({ ...s })),
       pdfUrl: p.pdfUrl, pdfFile: p.pdfFile, images: [...p.images],
+      seoTitle: p.seoTitle, seoDescription: p.seoDescription, seoKeywords: p.seoKeywords,
     });
   }
 
@@ -95,6 +102,8 @@ export default function ProductsAdmin() {
     (['title', 'categoryId', 'price', 'unit', 'usage', 'packagingSize', 'description', 'pdfUrl'] as const).forEach((k) =>
       fd.set(k, draft[k]),
     );
+    (['seoTitle', 'seoDescription', 'seoKeywords'] as const).forEach((k) => fd.set(k, draft[k] || ''));
+    (['slug', 'tagline', 'shortDescription'] as const).forEach((k) => fd.set(k, draft[k] || ''));
     fd.set('specs', JSON.stringify(draft.specs));
     if (pdf) fd.set('pdf', pdf);
     if (removePdf) fd.set('removePdf', '1');
@@ -197,6 +206,23 @@ export default function ProductsAdmin() {
               Title
               <input value={draft.title} onChange={(e) => setDraft({ ...draft, title: e.target.value })} required autoFocus />
             </label>
+            <label>
+              Slug (page address: /products/…)
+              <input
+                value={draft.slug}
+                maxLength={120}
+                placeholder="leave empty to create it from the title"
+                onChange={(e) => setDraft({ ...draft, slug: e.target.value.toLowerCase().replace(/[^a-z0-9]+/g, '-') })}
+              />
+            </label>
+            <label>
+              Tagline
+              <input value={draft.tagline || ''} maxLength={160} onChange={(e) => setDraft({ ...draft, tagline: e.target.value })} placeholder="One line shown under the product title" />
+            </label>
+            <label>
+              Short description ({(draft.shortDescription || '').length}/400)
+              <textarea rows={2} maxLength={400} value={draft.shortDescription || ''} onChange={(e) => setDraft({ ...draft, shortDescription: e.target.value })} />
+            </label>
             <div className="ad-2">
               <label>
                 Category
@@ -292,10 +318,17 @@ export default function ProductsAdmin() {
               </div>
             </fieldset>
 
+            <SeoFields
+              key={draft.id || 'new'}
+              value={draft}
+              autoTitle={draft.title ? draft.title + ' – Saku Gums Industries' : undefined}
+              onChange={(patch) => setDraft((d) => (d ? { ...d, ...patch } : d))}
+            />
+
             <fieldset className="ad-fs">
               <legend>Brochure PDF</legend>
               <label>
-                Upload PDF (max 15 MB){draft.pdfFile && !removePdf && !pdf ? ' — one is already uploaded' : ''}
+                Upload your own PDF (optional, max 15 MB; otherwise one is generated automatically){draft.pdfFile && !removePdf && !pdf ? ' — one is already uploaded' : ''}
                 <input type="file" accept="application/pdf" onChange={(e) => { setPdf(e.target.files?.[0] || null); setRemovePdf(false); }} />
               </label>
               {draft.pdfFile && !removePdf && !pdf && (

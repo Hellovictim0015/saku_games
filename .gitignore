@@ -8,4 +8,6 @@ next-env.d.ts
 
 .env*.local
 data/enquiries.json
+data/settings.json
+data/blogs.json
 private-uploads/

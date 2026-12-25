@@ -19,6 +19,11 @@ export type Product = {
   specs: Spec[]; // any other rows (Form, Brand, Color ...)
   pdfUrl: string; // external brochure link
   pdfFile: string; // uploaded brochure (file name inside /uploads)
+  tagline?: string;
+  shortDescription?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  seoKeywords?: string;
   images: string[]; // always 4 slots; '' = empty slot (file names inside /uploads)
   order: number;
   createdAt: string;

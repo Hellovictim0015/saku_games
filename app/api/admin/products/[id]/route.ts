@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import { isAdmin } from '@/lib/auth';
-import { applyProductForm } from '@/lib/productForm';
+import { applyProductForm, pickSlug } from '@/lib/productForm';
 import { readProducts, writeProducts, productView } from '@/lib/products';
-import { readCategories, removeImage, slugify, withLock } from '@/lib/storage';
+import { readCategories, removeImage, withLock } from '@/lib/storage';
 
 export const runtime = 'nodejs';
 
@@ -23,12 +23,9 @@ export async function PUT(req: Request, { params }: Ctx) {
       const { product, created, obsolete } = await applyProductForm(form, list[idx]);
       try {
         if (!cats.some((c) => c.id === product.categoryId)) throw new Error('Please choose a category');
-        if (product.title !== list[idx].title) {
-          let slug = slugify(product.title);
-          const base = slug;
-          for (let n = 2; list.some((p) => p.slug === slug && p.id !== id); n++) slug = base + '-' + n;
-          product.slug = slug;
-        }
+        // the address only changes when the slug field is edited, so shared links keep working
+        const wanted = String(form.get('slug') ?? list[idx].slug);
+        if (wanted !== list[idx].slug) product.slug = pickSlug(wanted, product.title, list, id);
         list[idx] = product;
         await writeProducts(list);
       } catch (e) {

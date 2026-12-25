@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 // Ported from the canvas design logic (hero slides, chemical wheel, FAQ, menu, about tabs, scroll-drawn quality line)
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useSettings } from './site/SettingsContext';
 
 type St = { slide: number; faq: number; menu: boolean; wheel: number; aboutTab: 'mission' | 'vision'; qp: number | null };
 
@@ -9,6 +10,7 @@ export type HomeState = any;
 const AUTOPLAY_SECONDS = 5;
 
 export function useHomeState(): HomeState {
+  const { hero } = useSettings();
   const [st, setSt] = useState<St>({ slide: 0, faq: 0, menu: false, wheel: 0, aboutTab: 'mission', qp: null });
   const setState = useCallback((p: Partial<St>) => setSt((s) => ({ ...s, ...p })), []);
   const slideTimer = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -82,6 +84,12 @@ export function useHomeState(): HomeState {
       { img: img.h2, mob: img.m2, eyebrow: 'PRINTING THICKENERS & BINDERS', titleA: 'Innovative Chemical Solutions for', titleB: 'Precise Fabric Printing', text: 'From advanced printing thickeners to specialty softeners – engineered in Ahmedabad for global quality.' },
       { img: img.h3, mob: img.m3, eyebrow: 'R&D-DRIVEN · ECO-FRIENDLY', titleA: 'Complete Range of Textile', titleB: 'Printing & Processing Chemicals', text: 'Enhance colour vibrancy and fabric feel with our sustainable thickeners, inks and finishing agents.' }
     ];
+    // images uploaded in Admin > Settings replace the built-in ones
+    slideData.forEach((s, i) => {
+      const own = hero[i];
+      if (own?.desktop) s.img = '/uploads/' + own.desktop;
+      if (own?.mobile || own?.desktop) s.mob = '/uploads/' + (own.mobile || own.desktop);
+    });
     const cur = st.slide;
     const slides = slideData.map((s: any, i: number) => {
       return {

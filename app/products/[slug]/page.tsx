@@ -17,7 +17,11 @@ async function find(slug: string) {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = await find((await params).slug);
   if (!p) return { title: 'Product not found' };
-  return { title: p.title + ' – Saku Gums Industries', description: p.description.slice(0, 160) };
+  return {
+    title: p.seoTitle || p.title + ' – Saku Gums Industries',
+    description: p.seoDescription || p.shortDescription || p.description.slice(0, 160),
+    keywords: p.seoKeywords || undefined,
+  };
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -36,20 +40,18 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   ].filter(Boolean) as { label: string; value: string }[];
 
   return (
-    <SiteShell title={p.title} subtitle={cat?.name} crumbs={[{ label: 'Products', href: '/products' }, ...(cat ? [{ label: cat.name, href: '/category/' + cat.slug }] : []), { label: p.title }]}>
+    <SiteShell title={p.title} subtitle={p.tagline || cat?.name} crumbs={[{ label: 'Products', href: '/products' }, ...(cat ? [{ label: cat.name, href: '/category/' + cat.slug }] : []), { label: p.title }]}>
         <div className="pd">
           <Gallery images={p.imageUrls} alt={p.title} />
           <div className="pd-info">
             <p className="pd-price">
               {p.price ? <>₹ {p.price} <small>/ {p.unit}</small></> : 'Price on request'}
             </p>
+            {p.shortDescription && <p className="pd-short">{p.shortDescription}</p>}
             <div className="pd-actions">
               <a href="/#quote" data-quote={p.title} className="sp-cta">Get a Quote</a>
-              {p.pdfLink ? (
-                <a href={p.pdfLink} target="_blank" rel="noopener noreferrer" className="sp-cta sp-ghost">📄 View PDF</a>
-              ) : (
-                <span className="pd-nopdf" aria-disabled="true">📄 PDF not uploaded by admin</span>
-              )}
+              {/* an admin-uploaded brochure wins; otherwise the data sheet is generated */}
+              <a href={p.pdfLink || '/products/' + p.slug + '/pdf'} target="_blank" rel="noopener noreferrer" className="sp-cta sp-ghost">📄 View PDF</a>
             </div>
             {rows.length > 0 && (
               <table className="pd-table">

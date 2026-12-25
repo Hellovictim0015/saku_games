@@ -65,3 +65,18 @@ select.ad-select { font: inherit; padding: 10px 12px; border: 1px solid #cfd9ea;
 .ad-main { min-width: 0; }
 .ad-main .ad-wrap { max-width: none; }
 @media (max-width: 760px) { .ad-shell { grid-template-columns: minmax(0, 1fr); align-content: start; } .ad-side { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px; } .ad-side nav { display: flex; flex-wrap: wrap; } .ad-sidefoot { margin: 0; display: flex; } }
+.ad-settings { display: grid; gap: 16px; max-width: 900px; }
+.ad-form-block { display: grid; gap: 12px; }
+.ad-form-block h2 { margin: 0; font-size: 18px; }
+.ad-form-block label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3a4a66; }
+.ad-form-block small { color: #5b6b86; }
+.ad-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.ad-hero { display: grid; gap: 8px; align-content: start; min-width: 0; font-size: 13px; }
+.ad-hero img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; background: #eaf0fa; }
+.ad-hero img.tall { object-fit: contain; }
+.ad-form-block .ad-check { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.ad-check input { width: auto; }
+.ad-savebar { position: sticky; bottom: 0; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px 0; background: #f3f6fb; }
+.ad-ok { background: #e6f6ec; color: #146c3a; padding: 9px 12px; border-radius: 9px; font-size: 14px; }
+@media (max-width: 640px) { .ad-3 { grid-template-columns: 1fr; } }
+.ad-fs label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: #3a4a66; }

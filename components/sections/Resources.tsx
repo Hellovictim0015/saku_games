@@ -3,7 +3,10 @@ import { Fragment } from 'react';
 import type { HomeState } from '../useHomeState';
 
 // ========== 10. RESOURCES + BLOG ==========
-export default function Resources({ v }: { v: HomeState }) {
+export type BlogCard = { tag: string; t: string; d: string; img: string; href: string };
+
+export default function Resources({ v, posts }: { v: HomeState; posts: BlogCard[] }) {
+  const cards: BlogCard[] = posts.length ? posts : v.posts.map((p: Omit<BlogCard, 'href'>) => ({ ...p, href: '/blog' }));
   return (
     <section id="resources" style={{ padding: "96px 0", background: "#F5F9FF" }}>
       <div className="wrap">
@@ -85,14 +88,14 @@ export default function Resources({ v }: { v: HomeState }) {
           <h3 style={{ margin: "0", fontWeight: "800", fontSize: "28px", letterSpacing: "-.6px" }}>
             Latest from the blog
           </h3>
-          <a href="#resources" style={{ fontWeight: "700", padding: "12px 0" }}>
+          <a href="/blog" style={{ fontWeight: "700", padding: "12px 0" }}>
             Read all articles →
           </a>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "20px" }}>
-          {v.posts.map((b: any, i: number) => (
+          {cards.map((b, i) => (
             <Fragment key={i}>
-              <a href="#resources" className="card lift zoom" style={{ display: "flex", flexDirection: "column", overflow: "hidden", color: "#0B1B33", padding: "10px" }}>
+              <a href={b.href} className="card lift zoom" style={{ display: "flex", flexDirection: "column", overflow: "hidden", color: "#0B1B33", padding: "10px" }}>
                 <div style={{ height: "200px", overflow: "hidden", borderRadius: "18px" }}>
                   <img src={b.img} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 </div>
